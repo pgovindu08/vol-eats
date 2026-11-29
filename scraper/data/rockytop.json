@@ -4,8 +4,8 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-11-29",
-  "scrapedAt": "2026-11-29T13:26:17.718Z",
-  "itemCount": 277,
+  "scrapedAt": "2026-11-29T21:47:04.457Z",
+  "itemCount": 276,
   "items": [
     {
       "id": "82755",
@@ -350,6 +350,44 @@
       "ingredients": "Bagel (POPPY BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, POPPY SEEDS, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE. ONION BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, MINCED ONIONS, CONTAINS LESS THAN 2% OF THE FOLLOWING: SALT, YEAST, WHEAT GLUTEN, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME.PLAIN BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR CONTAINS 2% OR LESS OF THE FOLLOWING: SALT, YEAST, VITAL WHEAT GLUTEN, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME. CINNAMON RAISIN BAGEL- WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, RAISINS, BROWN SUGAR, CINNAMON FLAVOR BITS (SUGAR, WHEAT FLOUR, CINNAMON AND SOYBEAN OIL), YEAST, SALT, WHEAT GLUTEN, DOUGH CONDITIONER (ENRICHED WHEAT FLOUR [WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID] WHEAT GLUTEN AND 2% OR LESS OF EACH OF THE FOLLOWING; CANOLA OIL, ASCORBIC ACID, ENZYMES, SALT), CARAMEL COLOR, CINNAMON, SUGAR CANE MOLASSES, VINEGAR, SESAME. SESAME BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, SESAME SEEDS, CONTAINS 2% OF LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE.)"
     },
     {
+      "id": "104968",
+      "name": "Blueberry Crumb Cupcake",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Blueberry coffee cake, topped with a buttery streusel crumble & light dusting of powdered sugar",
+      "serving": "each",
+      "nutrition": {
+        "calories": 160,
+        "total_fat": 4.5,
+        "saturated_fat": 2.5,
+        "trans_fat": 0,
+        "cholesterol": 5,
+        "sodium": 172,
+        "carbohydrate": 28,
+        "fiber": 1,
+        "total_sugars": 16,
+        "protein": 1.5,
+        "calcium": 1.2,
+        "iron": 0.7,
+        "potassium": 5
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": null,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Mix (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Water, Topping (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Blueberries, Powdered Sugar"
+    },
+    {
       "id": "82913",
       "name": "Chocolate Chip Cookie",
       "station": "Bakery",
@@ -388,26 +426,64 @@
       "ingredients": "Chocolate Chip Cookie (Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Palm oil, Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavor [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Semi-sweet chocolate chips (sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor, milk), Chocolate flavored chips (sugar, fractionated interesterified  vegetable fat [palm kernel and/or palm oils], cocoa powder [processed with alkali], dextrose, soy lecithin, polysorbate 60, sorbitan monostearate, natural flavor, salt, vanilla extract, milk), Water, Eggs, Dextrose, Contains 2% or less of: Molasses, Pregelatinized wheat starch, Baking soda, Salt, Natural and artificial flavors.)"
     },
     {
-      "id": "82739",
-      "name": "Dulce de Leche Brownie",
+      "id": "104969",
+      "name": "Chocolate Chip Crumb Cupcake",
       "station": "Bakery",
       "period": "Lunch",
-      "description": "Fudgy dessert bar with swirls of dulce de leche topping baked in",
-      "serving": "1 cut",
+      "description": "Tender coffee cake with semisweet chocolate chips, crowned with a buttery streusel crumb topping.",
+      "serving": "each",
       "nutrition": {
-        "calories": 300,
-        "total_fat": 8.5,
-        "saturated_fat": 4,
+        "calories": 190,
+        "total_fat": 6.5,
+        "saturated_fat": 3.5,
         "trans_fat": 0,
         "cholesterol": 5,
-        "sodium": 213,
-        "carbohydrate": 52,
-        "fiber": 2,
-        "total_sugars": 40,
-        "protein": 4,
-        "calcium": 39.9,
-        "iron": 2.1,
-        "potassium": 230
+        "sodium": 184,
+        "carbohydrate": 33,
+        "fiber": 1,
+        "total_sugars": 19,
+        "protein": 1.9,
+        "calcium": 4,
+        "iron": 0.9,
+        "potassium": 20
+      },
+      "vegan": false,
+      "vegetarian": null,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": null,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Mix (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Water, Topping (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Chocolate Chips (INGREDIENTS: SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER, MILKFAT, SOY LECITHIN, NATURAL FLAVOR. CONTAINS: MILK, SOY.), Powdered Sugar"
+    },
+    {
+      "id": "104966",
+      "name": "Cookies & Cream Blondie",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "The rich, buttery classic blondie combined with the irresistible crunch of OREO® cookies",
+      "serving": "1 cut",
+      "nutrition": {
+        "calories": 270,
+        "total_fat": 11,
+        "saturated_fat": 5,
+        "trans_fat": 0,
+        "cholesterol": 25,
+        "sodium": 264,
+        "carbohydrate": 40,
+        "fiber": 1,
+        "total_sugars": 26,
+        "protein": 2.8,
+        "calcium": 12.7,
+        "iron": 1.2,
+        "potassium": 30
       },
       "vegan": false,
       "vegetarian": true,
@@ -423,7 +499,45 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Brownie Mix (SUGAR, ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL, COCOA PROCESSEDWITH ALKALI, SOYBEAN OIL. CONTAINS 2% OR LESS OF: CORN STARCH, EGG WHITE, SALT, LEAVENING (BAKING SODA, MONOCALCIUM PHOSPHATE), NATURAL FLAVOR, SOY FLOUR, NONFAT MILK.), Condensed Whole Milk (MILK, SUGAR), Water"
+      "ingredients": "Yellow Cake (SUGAR, ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL, DEXTROSE. CONTAINS 2% OR LESS OF: LEAVENING (SODIUM ALUMINUM PHOSPHATE, BAKING SODA), PROPYLENE GLYCOL MONO AND DIESTERS OF FATTY ACIDS, MODIFIED CORN STARCH, EGGS WITH SODIUM SILICOALUMINATE, EGG WHITE, SALT, NONFAT MILK, MONO AND DIGLYCERIDES, SOY LECITHIN, XANTHAN GUM, WHEY, NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACT COLOR.), Oreo Pieces (UNBLEACHED ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), SUGAR, PALM OIL, SOYBEAN AND/OR CANOLA OIL, COCOA (PROCESSED WITH ALKALI), INVERT SUGAR, LEAVENING (BAKING SODA AND/OR CALCIUM PHOSPHATE), SOY LECITHIN, SALT, CHOCOLATE, NATURAL FLAVOR.), Brown Sugar, Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Liquid Whole Eggs (WHOLE EGG, CITRIC ACID, 0.15% WATER ADDED AS CARRIER FOR CITRIC ACID. CITRIC ACID ADDED TO PRESERVE COLOR.)"
+    },
+    {
+      "id": "104967",
+      "name": "Fudge Brownie",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Everything a brownie should be – rich, irresistibly chocolatey, and gooey with fudgy deliciousness",
+      "serving": "1 cut",
+      "nutrition": {
+        "calories": 290,
+        "total_fat": 11,
+        "saturated_fat": 6,
+        "trans_fat": 0,
+        "cholesterol": 55,
+        "sodium": 137,
+        "carbohydrate": 49,
+        "fiber": 2,
+        "total_sugars": 36,
+        "protein": 3.4,
+        "calcium": 7.6,
+        "iron": 2.4,
+        "potassium": 15
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Brownie Mix, Egg Blend, Unsalted Butter"
     },
     {
       "id": "82849",
@@ -540,6 +654,44 @@
       "ingredients": "Oatmeal Raisin Cookie (Sugar, Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid),Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavor [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Oats, Raisins (raisins, sunflower oil), Eggs, Molasses, Dextrose, Water, Contains 2% or less of: Pregelatinized wheat starch, Baking soda, Salt, Cinnamon, Defatted soy flour.)"
     },
     {
+      "id": "104970",
+      "name": "Powdered Sugar Donut Bites",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Freshly baked donut bites coated with powdered sugar",
+      "serving": "4 each",
+      "nutrition": {
+        "calories": 210,
+        "total_fat": 12,
+        "saturated_fat": 5.5,
+        "trans_fat": 0,
+        "cholesterol": 10,
+        "sodium": 302,
+        "carbohydrate": 23,
+        "fiber": 0,
+        "total_sugars": 10,
+        "protein": 2.2,
+        "calcium": 6.6,
+        "iron": 1.2,
+        "potassium": 40
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Donut Holes (ENRICHED UNBLEACHED WHEAT FLOUR (WHEAT FLOUR,NIACIN, REDUCED IRON, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID),PALM OIL, SUGAR, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF THEFOLLOWING: DEFATTED SOY FLOUR, EGG YOLKS, LEAVENING (SODIUM ACIDPYROPHOSPHATE, BAKING SODA), DEXTROSE, WHEAT STARCH, SALT, SKIM MILK,MODIFIED WHEAT STARCH, POTATO FLOUR, ARTIFICIAL FLAVOR, SODIUM STEAROYLLACTYLATE.), Powdered Sugar"
+    },
+    {
       "id": "82851",
       "name": "Strawberry Cream Cheese",
       "station": "Bakery",
@@ -614,44 +766,6 @@
         "tree_nuts": false
       },
       "ingredients": "Sugar Cookie (ENRICHED BLEACHED FLOUR (BLEACHED WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, MARGARINE (PALM OIL, WATER, SOYBEAN OIL, CONTAINS 2% OR LESS OF: SALT, MONO- AND DIGLYCERIDES, NATURAL FLAVORS [CONTAINS MILK], CITRIC ACID, VITAMIN A PALMITATE ADDED, BETA CAROTENE [COLOR]), EGGS, CONTAINS 2% OR LESS OF: INVERT SUGAR, SALT, BAKING SODA, DEFATTED SOY FLOUR.)"
-    },
-    {
-      "id": "82738",
-      "name": "Triple Chocolate Cherry Bar",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "A rich chocolate & cherry cake complete with chocolate chips and a smooth chocolate icing",
-      "serving": "1/96 cut",
-      "nutrition": {
-        "calories": 290,
-        "total_fat": 9.5,
-        "saturated_fat": 5,
-        "trans_fat": 0,
-        "cholesterol": 20,
-        "sodium": 279,
-        "carbohydrate": 49,
-        "fiber": 3,
-        "total_sugars": 37,
-        "protein": 2.6,
-        "calcium": 32.9,
-        "iron": 1.8,
-        "potassium": 160
-      },
-      "vegan": false,
-      "vegetarian": null,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Cherry Pie Filling (Cherries, High Fructose Corn Syrup, Water, Modified Food Starch. Contains 2 less than 2% of: Artificial Flavor, Citric Acid, Color Added (Red 40), Potassium Sorbate and Sodium Benzoate (Preservatives).), Icing (SUGAR, PALM OIL, WATER, CORN SYRUP, COCOA PROCESSED WITH ALKALI, CORN STARCH. CONTAINS 2% OR LESS OF: SALT, MONOGLYCERIDES, POTASSIUM SORBATE (PRESERVATIVE), POLYSORBATE 60, NATURAL AND ARTIFICIAL FLAVOR, SODIUM STEAROYL LACTYLATE, SODIUM ACID PYROPHOSPHATE, CITRIC ACID, COLOR ADDED, NONFAT MILK.), Devil's Food Cake (Sugar, Enriched Flour Bleached (Wheat Flour, Niacin, Iron, Thamin Mononitrate, Riboflavin, Folic Acid), Cocoa Processed with Alkali, Palm Oil, Dextrose, Leavening (Baking Soda, Sodium Aluminum Phosphate, Monocalcium Phosphate). Contains 2% or less of: Modified Corn Starch, Propylene Glycol Mono and Diesters of Fatty Acids, Egg White, Salt, Mono and Diglycerides, Sodium Caseinate, Dicalcium Phosphate, DATEM, Natural Flavor, Egg with Sodium Silicoaluminate, Nonfat Milk, Defatted Soy Flour.), Chocolate Chips (INGREDIENTS: SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER, MILKFAT, SOY LECITHIN, NATURAL FLAVOR. CONTAINS: MILK, SOY.), Egg Blend (WHOLE EGG, CITRIC ACID, 0.15% WATER ADDED AS CARRIER FOR CITRIC ACID. CITRIC ACID ADDED TO PRESERVE COLOR.)"
     },
     {
       "id": "82850",
@@ -2440,44 +2554,6 @@
       "ingredients": "Hot Dog Roll (UNBLEACHED ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, HIGH FRUCTOSE CORN SYRUP, YEAST, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONERS (CONTAINS ONE OR MORE OF THE FOLLOWING: SODIUM STEAROYL LACTYLATE, CALCIUM STEAROYL LACTYLATE, MONOGLYCERIDES, MONO- AND DI- GLYVERICES, DISTILLED MONOGLYCERIDES, CALCIUM PEROXIDE, CALCIUM IODATE, DATEM, ETHOXYLATED MONO AND DIGLYCERICES, ENZYMES, ASCORBIC ACID, CALCIUM CARBONATE, MONOCALCIUM PHOSPHATE, SESAME FLOUR, SOY LECITHIN, CALCIUM PROPIONATE (TO RETARD SPOILAGE))"
     },
     {
-      "id": "82744",
-      "name": "American Cheese",
-      "station": "Grill - Toppings",
-      "period": "Dinner",
-      "description": "Sliced American cheese",
-      "serving": "1 slice",
-      "nutrition": {
-        "calories": 50,
-        "total_fat": 4,
-        "saturated_fat": 2.5,
-        "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 119,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 0,
-        "protein": 2.8,
-        "calcium": 85.3,
-        "iron": 0,
-        "potassium": 100
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "American Cheese (American Cheese (Milk, Cheese Culture, Salt, Enzymes), Water, Cream, Potassium Citrate, Sodium Citrate, Sorbic Acid As A Preservative, Color Added, Sunflower Lecithin (Release Agent).)"
-    },
-    {
       "id": "103294",
       "name": "Diced Red Onion",
       "station": "Grill - Toppings",
@@ -2514,44 +2590,6 @@
         "tree_nuts": false
       },
       "ingredients": "Onion"
-    },
-    {
-      "id": "82728",
-      "name": "Dill Pickle Slices",
-      "station": "Grill - Toppings",
-      "period": "Dinner",
-      "description": "Dill pickle slices",
-      "serving": "2 slice",
-      "nutrition": {
-        "calories": 0,
-        "total_fat": 0,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 160,
-        "carbohydrate": 0,
-        "fiber": 0,
-        "total_sugars": 0,
-        "protein": 0.1,
-        "calcium": 8.5,
-        "iron": 0.1,
-        "potassium": 15
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Pickle Slices (FRESH  CUCUMBERS, WATER, SALT, DISTILLED VINEGAR, CONTAINS LESS THAN 2% OF DRIED  GARLIC, CALCIUM CHLORIDE, SPICE, SODIUM BENZOATE (TO PRESERVE FLAVOR),  MUSTARD SEED, DRIED RED PEPPERS, NATURAL FLAVOR, POLYSORBATE 80, OLEORESIN  TURMERIC)"
     },
     {
       "id": "82980",
@@ -2668,44 +2706,6 @@
       "ingredients": "Korean BBQ Sauce "
     },
     {
-      "id": "82801",
-      "name": "Lettuce",
-      "station": "Grill - Toppings",
-      "period": "Dinner",
-      "description": "Fresh lettuce leaves",
-      "serving": "1 cup",
-      "nutrition": {
-        "calories": 5,
-        "total_fat": 0,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 10,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 0,
-        "protein": 0.5,
-        "calcium": 13,
-        "iron": 0.3,
-        "potassium": 70
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Lettuce"
-    },
-    {
       "id": "82800",
       "name": "Shredded Cheddar & Monterey Jack",
       "station": "Grill - Toppings",
@@ -2780,44 +2780,6 @@
         "tree_nuts": false
       },
       "ingredients": "Onion"
-    },
-    {
-      "id": "83002",
-      "name": "Sliced Tomatoes",
-      "station": "Grill - Toppings",
-      "period": "Dinner",
-      "description": "Sliced fresh tomatoes",
-      "serving": "1 ozw",
-      "nutrition": {
-        "calories": 5,
-        "total_fat": 0,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 0,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 1,
-        "protein": 0.2,
-        "calcium": 2.8,
-        "iron": 0.1,
-        "potassium": 65
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Tomato "
     },
     {
       "id": "82872",
@@ -7646,42 +7608,42 @@
       "ingredients": "Tomato Basil Soup (WATER,  DICED TOMATOES IN JUICE (TOMATOES, TOMATO JUICE, CITRIC ACID, CALCIUM  CHLORIDE), TOMATO PASTE, HEAVY CREAM (FROM MILK), CELERY, CONTAINS LESS THAN  2% OF ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE  MONONITRATE, RIBOFLAVIN, FOLIC ACID), CARROT PUREE, ONIONS, UNSALTED BUTTER  (CREAM, NATURAL FLAVORINGS), BASIL, SALT, MODIFIED FOOD STARCH, SPICES)"
     },
     {
-      "id": "82979",
-      "name": "Chicken Noodle Soup",
+      "id": "104965",
+      "name": "Chicken & Wild Rice Soup",
       "station": "Soup",
       "period": "Dinner",
-      "description": "A rich chicken broth with thick egg noodles, tender pieces of chicken, carrots and celery",
+      "description": "Sautéed carrots, celery, onion, chicken stock, grilled chicken breast, wild and long grain rice, parsley, thyme, basil, tarragon",
       "serving": "6 fl oz",
       "nutrition": {
-        "calories": 35,
-        "total_fat": 0.5,
-        "saturated_fat": 0,
+        "calories": 160,
+        "total_fat": 8.5,
+        "saturated_fat": 4,
         "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 299,
-        "carbohydrate": 5,
-        "fiber": 0,
+        "cholesterol": 25,
+        "sodium": 741,
+        "carbohydrate": 16,
+        "fiber": 1,
         "total_sugars": 1,
-        "protein": 2.1,
-        "calcium": 11.4,
-        "iron": 0.4,
-        "potassium": 50
+        "protein": 3.9,
+        "calcium": 27.3,
+        "iron": 0.5,
+        "potassium": 250
       },
-      "vegan": false,
-      "vegetarian": false,
+      "vegan": null,
+      "vegetarian": null,
       "contains": {
-        "soy": false,
-        "eggs": true,
-        "fish": false,
-        "milk": false,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
       },
-      "ingredients": "Water, Chicken Noodle Soup (Water, Egg Noodle (semolina, eggs, egg white, niacin, iron [ferrous sulfate], thiamin mononitrate, riboflavin, folic acid), Chicken Meat, Carrots, Corn Starch, Celery, Parsley, Onions, Chicken Flavor Broth Concentrate (chicken stock, natural flavor, salt, sugar, yeast extract, chicken fat), Chicken Broth Concentrate (chicken stock, salt, chicken fat, natural flavor, vegetable juice concentrate [celery, onion, carrot], lactic acid, xanthan gum), Sea Salt, Sugar, Chicken Fat, Yeast Extract (yeast extract, salt).)"
+      "ingredients": "Chicken with Wild Rice Soup"
     },
     {
       "id": "82977",
@@ -9508,44 +9470,6 @@
       "ingredients": "Water, Red Lentil Pasta (RED LENTIL FLOUR.)"
     },
     {
-      "id": "82928",
-      "name": "Asparagus Mushroom Risotto",
-      "station": "Vegan",
-      "period": "Lunch",
-      "description": "Creamy Arborio rice with asparagus, and mushrooms ",
-      "serving": "1 cup",
-      "nutrition": {
-        "calories": 410,
-        "total_fat": 10.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 502,
-        "carbohydrate": 72,
-        "fiber": 5,
-        "total_sugars": 3,
-        "protein": 8.6,
-        "calcium": 28.8,
-        "iron": 0.6,
-        "potassium": 280
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Water, Arborio Rice, Water, Mushrooms, Onion, Red Bell Pepper, Asparagus, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Garlic, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Parsley, Black Pepper"
-    },
-    {
       "id": "103295",
       "name": "Black Bean Burger",
       "station": "Vegan",
@@ -9582,6 +9506,44 @@
         "tree_nuts": false
       },
       "ingredients": "Black Bean Veggie Burger (WATER, COOKED BLACK BEANS (BLACK BEANS, WATER), COOKED BROWN RICE (WATER, BROWN RICE), SOY PROTEIN CONCENTRATE, ONIONS, WHOLE KERNEL CORN, HYDRATED BULGUR WHEAT (WATER, BULGUR WHEAT), SOY PROTEIN ISOLATE, GREEN CHILES, CANOLA OIL, CONTAINS TWO PERCENT OR LESS OF SALT, SPICES, RED BELL PEPPERS, BLACK BEAN POWDER, METHYLCELLULOSE, YEAST EXTRACT, SUGAR, ONION POWDER, TOMATO POWDER, CARAMEL COLOR, NATURAL FLAVOR, GARLIC POWDER, PAPRIKA (COLOR), TURMERIC (COLOR).)"
+    },
+    {
+      "id": "104963",
+      "name": "Yuca Fries",
+      "station": "Vegan",
+      "period": "Lunch",
+      "description": "Steak cut yuca fries",
+      "serving": "4 each",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 7,
+        "saturated_fat": 1,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 186,
+        "carbohydrate": 27,
+        "fiber": 3,
+        "total_sugars": 1,
+        "protein": 0.5,
+        "calcium": 15,
+        "iron": 0,
+        "potassium": 300
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Yuca Steak Fries"
     },
     {
       "id": "82971",

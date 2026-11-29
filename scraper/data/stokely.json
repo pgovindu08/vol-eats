@@ -4,7 +4,7 @@
   "serviceAreaId": 116094,
   "source": "https://dining.utk.edu/vendor/stokely-dining-hall/",
   "date": "2026-11-29",
-  "scrapedAt": "2026-11-29T13:26:17.886Z",
+  "scrapedAt": "2026-11-29T21:47:04.599Z",
   "itemCount": 263,
   "items": [
     {
@@ -8026,44 +8026,6 @@
       "ingredients": "Broccoli"
     },
     {
-      "id": "104930",
-      "name": "BBQ Chicken Drumstick",
-      "station": "Rotisserie/Made Without Gluten",
-      "period": "Dinner",
-      "description": "Savor the bold flavors of our Baked BBQ-Seasoned Chicken Drumstick, a perfect blend of smoky & sweet",
-      "serving": "each",
-      "nutrition": {
-        "calories": 220,
-        "total_fat": 10.5,
-        "saturated_fat": 3,
-        "trans_fat": 0,
-        "cholesterol": 95,
-        "sodium": 520,
-        "carbohydrate": 9,
-        "fiber": 0,
-        "total_sugars": 8,
-        "protein": 23.4,
-        "calcium": 2.8,
-        "iron": 1.3,
-        "potassium": 330
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Chicken Drumstick, Barbecue Sauce, Kosher Salt, Granulated Sugar, Paprika, Chili Powder, Garlic Powder, Black Pepper, Cayenne Pepper"
-    },
-    {
       "id": "78611",
       "name": "Cut Green Beans",
       "station": "Rotisserie/Made Without Gluten",
@@ -8100,6 +8062,44 @@
         "tree_nuts": false
       },
       "ingredients": "Green Beans, Red Bell Pepper, Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Italian Seasoning (Spices (including Thyme and Oregano).), Kosher Salt"
+    },
+    {
+      "id": "104964",
+      "name": "Roast Pork Butt",
+      "station": "Rotisserie/Made Without Gluten",
+      "period": "Dinner",
+      "description": "Seasoned, slow-roasted pork butt",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 11,
+        "saturated_fat": 4,
+        "trans_fat": 0,
+        "cholesterol": 55,
+        "sodium": 193,
+        "carbohydrate": 0,
+        "fiber": 0,
+        "total_sugars": 0,
+        "protein": 15.8,
+        "calcium": 15.5,
+        "iron": 1,
+        "potassium": 290
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Pork Shoulder, Water, Kosher Salt, Black Pepper"
     },
     {
       "id": "104931",
