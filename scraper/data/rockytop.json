@@ -4,8 +4,8 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-12-04",
-  "scrapedAt": "2026-12-04T06:51:15.050Z",
-  "itemCount": 267,
+  "scrapedAt": "2026-12-04T17:01:48.171Z",
+  "itemCount": 270,
   "items": [
     {
       "id": "97921",
@@ -2212,44 +2212,6 @@
       "ingredients": "Buffalo Wing Sauce (DISTILLED VINEGAR, AGED CAYENNE RED PEPPERS, SALT, WATER, CANOLA OIL, PAPRIKA, XANTHAN GUM (THICKENER), GARLIC POWDER & NATURAL FLAVOR.)"
     },
     {
-      "id": "98095",
-      "name": "Garlic Parmesan Sauce",
-      "station": "Grill - Toppings",
-      "period": "Lunch",
-      "description": "Garlic Parmesan Sauce",
-      "serving": "1 serving",
-      "nutrition": {
-        "calories": 2670,
-        "total_fat": 262,
-        "saturated_fat": 46,
-        "trans_fat": 2.5,
-        "cholesterol": 45,
-        "sodium": 14630,
-        "carbohydrate": 62,
-        "fiber": 8,
-        "total_sugars": 18,
-        "protein": 27.7,
-        "calcium": 582.5,
-        "iron": 4,
-        "potassium": 860
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": true,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Wing Sauce (WATER, VEGETABLE OIL (SOYBEAN AND/OR CANOLA),  MARGARINE (SOYBEAN AND HYDROGENATED SOYBEAN OILS, WATER, SALT, MONO AND  DIGLYCERIDES, SOY LECITHIN, SODIUM BENZOATE [PRESERVATIVE], NATURAL &  ARTIFICIAL FLAVOR, BETA-CAROTENE [COLOR], VITAMIN A PALMITATE), DISTILLED  VINEGAR, GARLIC,* PARMESAN CHEESE (PASTEURIZED PART-SKIM MILK, CHEESE  CULTURES, SALT, ENZYMES), SALT, CONTAINS LESS THAN 2% OF AGED CAYENNE RED  PEPPER, SUGAR, ONION CONCENTRATE (ONION JUICE, ONION JUICE CONCENTRATE, SALT,  ONION OIL), PHOSPHORIC ACID, WHEY PROTEIN CONCENTRATE, XANTHAN GUM, CITRIC  ACID, SPICE, NATURAL FLAVOR, POLYSORBATE 60, PROPYLENE GLYCOL ALGINATE,  SORBIC ACID AND SODIUM BENZOATE (PRESERVATIVES), BETA CAROTENE (COLOR),  LACTIC ACID, CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR). *DRIED.)"
-    },
-    {
       "id": "97937",
       "name": "MANGO HABANERO BBQ Sauce",
       "station": "Grill - Toppings",
@@ -2865,27 +2827,27 @@
       "description": "Plant-based sausage",
       "serving": "1/4 cup",
       "nutrition": {
-        "calories": 50,
-        "total_fat": 2,
-        "saturated_fat": 0.5,
+        "calories": 40,
+        "total_fat": 1,
+        "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 194,
-        "carbohydrate": 3,
+        "sodium": 162,
+        "carbohydrate": 2,
         "fiber": 1,
-        "total_sugars": 0,
-        "protein": 6.8,
-        "calcium": 20.3,
-        "iron": 1.2,
-        "potassium": 80
+        "total_sugars": 1,
+        "protein": 6.1,
+        "calcium": 23.4,
+        "iron": 0.6,
+        "potassium": 75
       },
-      "vegan": false,
+      "vegan": true,
       "vegetarian": true,
       "contains": {
         "soy": true,
-        "eggs": true,
+        "eggs": false,
         "fish": false,
-        "milk": true,
+        "milk": false,
         "wheat": true,
         "gluten": true,
         "peanut": false,
@@ -2893,7 +2855,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, vegetable oil (corn, canola and/or sunflower), egg whites, soy protein concentrate, sodium caseinate, modified food starch, natural and artificial flavors (contains milk), contains 2% or less of soy protein isolate, hydrolyzed vegetable protein (wheat, soy and corn), spices, yeast extract, fruit juice for color, salt, methylcellulose, sodium tripolyphosphate, disodium inosinate, potassium salt, disodium guanylate, onion powder, tetrasodium pyrophosphate, sodium hexametaphosphate, monosodium phosphate, succinic acid. Vitamins and Minerals: niacinamide, iron (ferrous sulfate), vitamin B1 (thiamin mononitrate), vitamin B6 (pyridoxine hydrochloride), vitamin B12, vitamin B2 (riboflavin))"
+      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, soy protein concentrate, corn oil. Contains 2% or less of yeast extract, spices, salt, dextrose, maltodextrin, cooked onion and carrot juice concentrate, natural flavors, sugar, paprika color, garlic powder, onion powder, soy sauce (water, soybeans, salt))"
     },
     {
       "id": "98062",
@@ -3359,27 +3321,27 @@
       "description": "Plant-based sausage",
       "serving": "1/4 cup",
       "nutrition": {
-        "calories": 50,
-        "total_fat": 2,
-        "saturated_fat": 0.5,
+        "calories": 40,
+        "total_fat": 1,
+        "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 194,
-        "carbohydrate": 3,
+        "sodium": 162,
+        "carbohydrate": 2,
         "fiber": 1,
-        "total_sugars": 0,
-        "protein": 6.8,
-        "calcium": 20.3,
-        "iron": 1.2,
-        "potassium": 80
+        "total_sugars": 1,
+        "protein": 6.1,
+        "calcium": 23.4,
+        "iron": 0.6,
+        "potassium": 75
       },
-      "vegan": false,
+      "vegan": true,
       "vegetarian": true,
       "contains": {
         "soy": true,
-        "eggs": true,
+        "eggs": false,
         "fish": false,
-        "milk": true,
+        "milk": false,
         "wheat": true,
         "gluten": true,
         "peanut": false,
@@ -3387,7 +3349,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, vegetable oil (corn, canola and/or sunflower), egg whites, soy protein concentrate, sodium caseinate, modified food starch, natural and artificial flavors (contains milk), contains 2% or less of soy protein isolate, hydrolyzed vegetable protein (wheat, soy and corn), spices, yeast extract, fruit juice for color, salt, methylcellulose, sodium tripolyphosphate, disodium inosinate, potassium salt, disodium guanylate, onion powder, tetrasodium pyrophosphate, sodium hexametaphosphate, monosodium phosphate, succinic acid. Vitamins and Minerals: niacinamide, iron (ferrous sulfate), vitamin B1 (thiamin mononitrate), vitamin B6 (pyridoxine hydrochloride), vitamin B12, vitamin B2 (riboflavin))"
+      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, soy protein concentrate, corn oil. Contains 2% or less of yeast extract, spices, salt, dextrose, maltodextrin, cooked onion and carrot juice concentrate, natural flavors, sugar, paprika color, garlic powder, onion powder, soy sauce (water, soybeans, salt))"
     },
     {
       "id": "98109",
@@ -3853,27 +3815,27 @@
       "description": "Plant-based sausage",
       "serving": "1/4 cup",
       "nutrition": {
-        "calories": 50,
-        "total_fat": 2,
-        "saturated_fat": 0.5,
+        "calories": 40,
+        "total_fat": 1,
+        "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 194,
-        "carbohydrate": 3,
+        "sodium": 162,
+        "carbohydrate": 2,
         "fiber": 1,
-        "total_sugars": 0,
-        "protein": 6.8,
-        "calcium": 20.3,
-        "iron": 1.2,
-        "potassium": 80
+        "total_sugars": 1,
+        "protein": 6.1,
+        "calcium": 23.4,
+        "iron": 0.6,
+        "potassium": 75
       },
-      "vegan": false,
+      "vegan": true,
       "vegetarian": true,
       "contains": {
         "soy": true,
-        "eggs": true,
+        "eggs": false,
         "fish": false,
-        "milk": true,
+        "milk": false,
         "wheat": true,
         "gluten": true,
         "peanut": false,
@@ -3881,7 +3843,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, vegetable oil (corn, canola and/or sunflower), egg whites, soy protein concentrate, sodium caseinate, modified food starch, natural and artificial flavors (contains milk), contains 2% or less of soy protein isolate, hydrolyzed vegetable protein (wheat, soy and corn), spices, yeast extract, fruit juice for color, salt, methylcellulose, sodium tripolyphosphate, disodium inosinate, potassium salt, disodium guanylate, onion powder, tetrasodium pyrophosphate, sodium hexametaphosphate, monosodium phosphate, succinic acid. Vitamins and Minerals: niacinamide, iron (ferrous sulfate), vitamin B1 (thiamin mononitrate), vitamin B6 (pyridoxine hydrochloride), vitamin B12, vitamin B2 (riboflavin))"
+      "ingredients": "Vegan Sausage Patty (Water, wheat gluten, soy flour, soy protein concentrate, corn oil. Contains 2% or less of yeast extract, spices, salt, dextrose, maltodextrin, cooked onion and carrot juice concentrate, natural flavors, sugar, paprika color, garlic powder, onion powder, soy sauce (water, soybeans, salt))"
     },
     {
       "id": "98152",
@@ -4796,6 +4758,44 @@
       "ingredients": "Garlic Toast "
     },
     {
+      "id": "105647",
+      "name": "Bow Ties",
+      "station": "Pasta Build Your Own",
+      "period": "Lunch",
+      "description": "Fresh cooked al dente bow-tie pasta",
+      "serving": "1/4 cup",
+      "nutrition": {
+        "calories": 50,
+        "total_fat": 0,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 0,
+        "carbohydrate": 10,
+        "fiber": 1,
+        "total_sugars": 0,
+        "protein": 1.8,
+        "calcium": 6.1,
+        "iron": 0.4,
+        "potassium": 30
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Water, Pasta (SEMOLINA (WHEAT), DURUM WHEAT FLOUR, NIACIN (VITAMIN B3), FERROUS SULPHATE OR FERROUS LACTATE (IRON), THIAMINE MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID.)"
+    },
+    {
       "id": "98096",
       "name": "Caesar Salad",
       "station": "Pasta Build Your Own",
@@ -4872,44 +4872,6 @@
       "ingredients": "Heavy Cream, Whole Milk, Onion, Cajun Seasoning (GARLIC, SPICES (INCLUDING PAPRIKA, OREGANO, RED PEPPER), SALT AND ONION.), Unsalted Butter (Pasteurized Cream, Natural Flavoring.), Paprika, Garlic, Kosher Salt, Black Pepper"
     },
     {
-      "id": "105069",
-      "name": "Fettuccine",
-      "station": "Pasta Build Your Own",
-      "period": "Lunch",
-      "description": "Fettuccine pasta",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 120,
-        "total_fat": 0.5,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 8,
-        "carbohydrate": 24,
-        "fiber": 2,
-        "total_sugars": 1,
-        "protein": 4.3,
-        "calcium": 15.6,
-        "iron": 1,
-        "potassium": 70
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Water, Fettuccine (SEMOLINA (WHEAT), DURUM WHEAT FLOUR, NIACIN (VITAMIN B3), FERROUS SULPHATE OR FERROUS LACTATE (IRON), THIAMINE MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID.)"
-    },
-    {
       "id": "105070",
       "name": "Garlic Roasted Broccoli",
       "station": "Pasta Build Your Own",
@@ -4948,26 +4910,26 @@
       "ingredients": "Broccoli, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic, Kosher Salt, Black Pepper"
     },
     {
-      "id": "105068",
-      "name": "Grilled Blackened Chicken Breast",
+      "id": "105646",
+      "name": "Grilled Chicken",
       "station": "Pasta Build Your Own",
       "period": "Lunch",
-      "description": "Grilled chicken breast seasoned with salt free Cajun seasoning",
-      "serving": "1 serving",
+      "description": "Grilled seasoned boneless chicken thigh",
+      "serving": "3 ozw",
       "nutrition": {
-        "calories": 180,
-        "total_fat": 6.5,
-        "saturated_fat": 1.5,
+        "calories": 120,
+        "total_fat": 5,
+        "saturated_fat": 1,
         "trans_fat": 0,
-        "cholesterol": 75,
-        "sodium": 641,
-        "carbohydrate": 3,
+        "cholesterol": 80,
+        "sodium": 133,
+        "carbohydrate": 0,
         "fiber": 0,
         "total_sugars": 0,
-        "protein": 28.3,
-        "calcium": 3.6,
-        "iron": 1.2,
-        "potassium": 440
+        "protein": 16.8,
+        "calcium": 6.9,
+        "iron": 0.7,
+        "potassium": 210
       },
       "vegan": false,
       "vegetarian": false,
@@ -4983,7 +4945,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Grilled Chicken (Boneless, skinless chicken breast strips with rib meat, water, modified food starch, seasoning [maltodextrin, salt, sugar, flavors, vegetable stock (carrot, onion, celery), carrot powder, garlic powder], vinegar, sodium phosphates, salt.), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Paprika, Kosher Salt, Dried Thyme Leaf, Dried Oregano, Garlic Powder, Dried Parsley Flakes, Black Pepper, Cayenne Pepper"
+      "ingredients": "Chicken Thigh, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Black Pepper, Kosher Salt"
     },
     {
       "id": "105066",
@@ -5404,6 +5366,44 @@
       "ingredients": "Blueberries, Ice Cubes, Apple Juice (APPLE JUICE FROM CONCENTRATE (FILTERED WATER AND APPLE JUICE CONCENTRATE), NATURAL FLAVORS, MALIC ACID AND ASCORBIC ACID (VITAMIN C).)"
     },
     {
+      "id": "105650",
+      "name": "Apple Crumb Cupcake",
+      "station": "Produce Market",
+      "period": "Lunch",
+      "description": "Freshly baked individual apple coffee cake topped with streusel crumb topping and powdered sugar",
+      "serving": "each",
+      "nutrition": {
+        "calories": 150,
+        "total_fat": 4.5,
+        "saturated_fat": 2.5,
+        "trans_fat": 0,
+        "cholesterol": 5,
+        "sodium": 164,
+        "carbohydrate": 27,
+        "fiber": 1,
+        "total_sugars": 16,
+        "protein": 1.4,
+        "calcium": 0.9,
+        "iron": 0.7,
+        "potassium": 10
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": null,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Mix (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Water, Apples, Topping (CAKE MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, LEAVENING(BAKING SODA, SODIUM ALUMINUM PHOSPHATE).CONTAINS 2% OR LESS OF: DEXTROSE, NONFAT MILK,EGG YOLK WITH SODIUM SILICOALUMINATE, SALT,MODIFIED CORN STARCH, EGGS WITH SODIUMSILICOALUMINATE, XANTHAN GUM, SOY LECITHIN, WHEY,NATURAL FLAVOR, ANNATTO AND TURMERIC EXTRACTCOLOR.TOPPING MIX: ENRICHED FLOUR BLEACHED(WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE,RIBOFLAVIN, FOLIC ACID), BROWN SUGAR, SUGAR, PALMOIL, CINNAMON, SOY FLOUR, EGG, NONFAT MILK.), Powdered Sugar"
+    },
+    {
       "id": "97939",
       "name": "Baby Spinach",
       "station": "Produce Market",
@@ -5516,6 +5516,82 @@
         "tree_nuts": false
       },
       "ingredients": "Banana Peppers (Banana Peppers, Water, Distilled Vinegar, Salt, Calcium Chloride (Firming Agent), Sodium Benzoate (Preservative), Sodium Bisulfite (To Retain Color), FD&C Yellow #5, and Turmeric (For Color).)"
+    },
+    {
+      "id": "105651",
+      "name": "Cheese Danish",
+      "station": "Produce Market",
+      "period": "Lunch",
+      "description": "Freshly baked sugar-topped cheese pastry",
+      "serving": "each",
+      "nutrition": {
+        "calories": 250,
+        "total_fat": 22,
+        "saturated_fat": 8,
+        "trans_fat": 0.5,
+        "cholesterol": 15,
+        "sodium": 183,
+        "carbohydrate": 31,
+        "fiber": 1,
+        "total_sugars": 6,
+        "protein": 5.1,
+        "calcium": 28.6,
+        "iron": 0.4,
+        "potassium": 75
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Danish Cheese Pastry"
+    },
+    {
+      "id": "105649",
+      "name": "Chocolate Scone",
+      "station": "Produce Market",
+      "period": "Lunch",
+      "description": "Freshly baked scone with chocolate chips",
+      "serving": "each",
+      "nutrition": {
+        "calories": 100,
+        "total_fat": 4.5,
+        "saturated_fat": 2.5,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 88,
+        "carbohydrate": 14,
+        "fiber": 1,
+        "total_sugars": 6,
+        "protein": 1.3,
+        "calcium": 20.1,
+        "iron": 0.7,
+        "potassium": 45
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": false,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Chocolate Chunk Scone (Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Palm Oil, Semisweet Chocolate Chunks (sugar, Unsweetened Chocolate, Cocoa Butter, Soy Lecithin, Natural Flavor), Modified Whey, Cinnamon Drops (sugar, Palm And/or Palm Kernel Oil, Cinnamon, Dried Nonfat Milk, Soy Lecithin), Brown Sugar, Modified Corn Starch, Blueberries, High Fructose Corn Syrup (glucose-fructose), Baking Soda, Dextrose, Dried Nonfat Milk, Monocalcium Phosphate, Salt, Cinnamon, Sodium Aluminum Phosphate, Distilled Monoglycerides, Xanthan Gum, Oat Fiber, Corn Flour, Natural Flavor, Fruit and Vegetable Juice Color, Citric Acid (to Protect Color).)"
     },
     {
       "id": "97945",
@@ -7228,42 +7304,80 @@
       "ingredients": "Green Onion"
     },
     {
-      "id": "105337",
-      "name": "Boston Clam Chowder",
+      "id": "105561",
+      "name": "Sweet Tomato Soup",
       "station": "Soup",
-      "period": "Dinner",
-      "description": "Clams, potato, mild whitefish, celery and onions seasoned with garlic, black pepper and spices",
+      "period": "Lunch",
+      "description": "A puree of tomatoes, sweet potatoes,  onions and vegetable broth",
       "serving": "6 fl oz",
       "nutrition": {
-        "calories": 170,
-        "total_fat": 8.5,
-        "saturated_fat": 2.5,
+        "calories": 70,
+        "total_fat": 1.5,
+        "saturated_fat": 0,
         "trans_fat": 0,
-        "cholesterol": 15,
-        "sodium": 738,
-        "carbohydrate": 19,
+        "cholesterol": 0,
+        "sodium": 158,
+        "carbohydrate": 13,
         "fiber": 1,
-        "total_sugars": 5,
-        "protein": 5.1,
-        "calcium": 122.4,
-        "iron": 0.4,
-        "potassium": 450
+        "total_sugars": 7,
+        "protein": 1.3,
+        "calcium": 18.9,
+        "iron": 0.6,
+        "potassium": 180
       },
-      "vegan": false,
-      "vegetarian": false,
+      "vegan": true,
+      "vegetarian": true,
       "contains": {
         "soy": false,
         "eggs": false,
-        "fish": true,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
         "peanut": false,
         "sesame": false,
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Clam Chowder  (WATER, DEHYDRATED POTATOES (COOKED POTATOES,  SODIUM ACID PYROPHOSPHATE), CHOPPED CLAMS (CLAMS, CLAM JUICE, SODIUM  TRIPOLYPHOSPHATE), MODIFIED FOOD STARCH, CELERY, SOYBEAN OIL, MARGARINE  (SOYBEAN OIL, HYDROGENATED SOYBEAN OIL, WATER, SALT, MONO & DIGLYCERIDES,  SOY LECITHIN, SODIUM BENZOATE [PRESERVATIVE], NATURAL AND ARTIFICIAL FLAVOR,  BETA-CAROTENE [COLOR], VITAMIN A PALMITATE), CONTAINS LESS THAN 2% OF  ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE,  RIBOFLAVIN, FOLIC ACID), SALT, SEASONING (SALT, DEHYDRATED ONION, HYDROLYZED  WHEAT PROTEIN, SPICE, AUTOLYZED YEAST, DISODIUM GUANYLATE, DISODIUM  INOSINATE, DEHYDRATED GARLIC, NATURAL FLAVOR), POLLOCK (FISH), NATURAL AND  ARTIFICIAL FLAVOR, POTASSIUM CHLORIDE, CODFISH ROE POWDER, PARSLEY), Whole Milk"
+      "ingredients": "Water, Tomatoes, Sweet Potato, Onion, Tomato Paste, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Granulated Sugar, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic, Black Pepper, Dried Bay Leaf"
+    },
+    {
+      "id": "105560",
+      "name": "Brunswick Pork Stew",
+      "station": "Soup",
+      "period": "Dinner",
+      "description": "Pork stew made with beans, corn,  Worcestershire and hot sauce",
+      "serving": "6 fl oz",
+      "nutrition": {
+        "calories": 190,
+        "total_fat": 5.5,
+        "saturated_fat": 2,
+        "trans_fat": 0,
+        "cholesterol": 60,
+        "sodium": 190,
+        "carbohydrate": 12,
+        "fiber": 2,
+        "total_sugars": 1,
+        "protein": 20.6,
+        "calcium": 22.4,
+        "iron": 1.7,
+        "potassium": 530
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Water, Seasoned Pork, Lima Beans, Corn Kernels, Red Skin Potatoes, Tomato Puree, Tomatoes, Lemon Juice, Hot Sauce, Garlic  Herb Seasoning, Kosher Salt"
     },
     {
       "id": "98139",
@@ -8254,44 +8368,6 @@
       "ingredients": "Rice Flour (Sweet White Rice Flour, Whole Grain Brown Rice Flour, Potato Starch, Whole Grain Sweet White Sorghum Flour, Tapioca Flour, Xanthan Gum.), Granulated Sugar, Apple Pie Filling (APPLE SLICES, WATER, HIGH FRUCTOSE CORN SYRUP,  FOOD STARCH MODIFIED (CORN), APPLE JUICE CONCENTRATE, NATURAL FRUIT FLAVOR,  POTASSIUM SORBATE (PRESERVATIVE), CITRIC ACID, SPICES AND ASCORBIC ACID TO  MAINTIN COLOR. ), Oat Milk (Oat base (water, oats), low erucic acid rapeseed oil. Contains 2% or less of: dipotassium phosphate, calcium carbonate, tricalcium phosphate, sea salt, dicalcium phosphate, riboflavin, vitamin A acetate, vitamin D2, vitamin B12), Plant Based Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Rice Flour (Sweet White Rice Flour, Whole Grain Brown Rice Flour, Potato Starch, Whole Grain Sweet White Sorghum Flour, Tapioca Flour, Xanthan Gum.), Plant Based Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Egg Substitute (Potato Starch, Tapioca Flour, Baking Soda, Psyllium Husk Powder), Baking Powder, Brown Sugar, Granulated Sugar, Xanthan Gum, Kosher Salt, Pure Vanilla Extract, Cinnamon"
     },
     {
-      "id": "98059",
-      "name": "Chickpea Scramble Biscuit Cup",
-      "station": "True Balance",
-      "period": "Breakfast",
-      "description": "Biscuit cup filled with a chickpea scramble & plant-based mozzarella",
-      "serving": "each",
-      "nutrition": {
-        "calories": 270,
-        "total_fat": 6.5,
-        "saturated_fat": 3,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 414,
-        "carbohydrate": 24,
-        "fiber": 2,
-        "total_sugars": 14,
-        "protein": 3.7,
-        "calcium": 270.1,
-        "iron": 1.1,
-        "potassium": 180
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Oat Milk (Oat base (water, oats), low erucic acid rapeseed oil. Contains 2% or less of: dipotassium phosphate, calcium carbonate, tricalcium phosphate, sea salt, dicalcium phosphate, riboflavin, vitamin A acetate, vitamin D2, vitamin B12), Rice Flour (Sweet White Rice Flour, Whole Grain Brown Rice Flour, Potato Starch, Whole Grain Sweet White Sorghum Flour, Tapioca Flour, Xanthan Gum.), Garbanzo Beans, Granulated Sugar, Vegan Mozzarella Cheese (Daiya Oat CreamTM blend (water, gluten-free oat flour, pea protein), Tapioca starch, Coconut oil, Expeller pressed safflower oil, Calcium phosphate, Less than 2 percent of: Corn starch, Yeast extract, Salt, Dextrose, Lactic acid, Natural flavors.), Earth Balance Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Mushrooms, Onion, Baking Powder, Nutritional Yeast, Xanthan Gum, Garlic, Kosher Salt, Turmeric, Kosher Salt, Black Pepper"
-    },
-    {
       "id": "98060",
       "name": "Crispy Tater Tots",
       "station": "True Balance",
@@ -8366,6 +8442,44 @@
         "tree_nuts": false
       },
       "ingredients": "Honeydew, Cantaloupe, Pineapple, Red Grapes"
+    },
+    {
+      "id": "105648",
+      "name": "Fried Just Egg",
+      "station": "True Balance",
+      "period": "Breakfast",
+      "description": "Fried plant-based egg patty",
+      "serving": "each",
+      "nutrition": {
+        "calories": 120,
+        "total_fat": 9,
+        "saturated_fat": 0.5,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 257,
+        "carbohydrate": 2,
+        "fiber": 0,
+        "total_sugars": 0,
+        "protein": 7.1,
+        "calcium": 5.3,
+        "iron": 0,
+        "potassium": 0
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Vegan Egg Patty (WATER, MUNG BEAN PROTEIN ISOLATE, EXPELLER-PRESSED CANOLA OIL, CORN STARCH, CONTAINS LESS THAN 2% OF BAKING POWDER (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORN STARCH, MONOCALCIUM PHOSPHATE), DEHYDRATED GARLIC, DEHYDRATED ONION, CARROT EXTRACT (COLOR), TURMERIC EXTRACT (COLOR), SALT, TRANSGLUTAMINASE.), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i))"
     },
     {
       "id": "97965",
@@ -8596,26 +8710,26 @@
       "ingredients": "Honeydew, Cantaloupe, Pineapple, Red Grapes"
     },
     {
-      "id": "97903",
-      "name": "Housemade  BBQ Seasoning",
+      "id": "105652",
+      "name": "Hearty Lentil & Potato Soup",
       "station": "True Balance",
       "period": "Lunch",
-      "description": "A blend of garlic, paprika and other spices",
-      "serving": "1 gram",
+      "description": "Lentils, potatoes, onion, bell pepper, celery, carrot, herbs and garlic in tomato-vegetable broth",
+      "serving": "6 fl oz",
       "nutrition": {
-        "calories": 5,
-        "total_fat": 0,
+        "calories": 110,
+        "total_fat": 1.5,
         "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 102,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 0,
-        "protein": 0.1,
-        "calcium": 3,
-        "iron": 0.2,
-        "potassium": 15
+        "sodium": 293,
+        "carbohydrate": 20,
+        "fiber": 3,
+        "total_sugars": 2,
+        "protein": 6.1,
+        "calcium": 22,
+        "iron": 1.6,
+        "potassium": 270
       },
       "vegan": true,
       "vegetarian": true,
@@ -8631,7 +8745,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Kosher Salt, Paprika, Chili Powder (CHILI PEPPER, SPICES, SALT, SILICON DIOXIDE (TO MAKE FREE FLOWING) AND GARLIC), Garlic Powder, Cumin, Onion Powder, Black Pepper"
+      "ingredients": "Water, Lentil, Russet Potato, Carrots, Celery, Onion, Red Bell Pepper, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Garlic, Tomato Paste, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Black Pepper, Dried Bay Leaf, Dried Thyme Leaf"
     },
     {
       "id": "98077",

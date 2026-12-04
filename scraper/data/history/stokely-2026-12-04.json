@@ -4,9 +4,47 @@
   "serviceAreaId": 116094,
   "source": "https://dining.utk.edu/vendor/stokely-dining-hall/",
   "date": "2026-12-04",
-  "scrapedAt": "2026-12-04T06:51:15.260Z",
-  "itemCount": 304,
+  "scrapedAt": "2026-12-04T17:01:48.350Z",
+  "itemCount": 295,
   "items": [
+    {
+      "id": "105642",
+      "name": "Boston Cream Parfait",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Layers of yellow cake , vanilla pudding, chocolate sauce, whipped topping and grated chocolate",
+      "serving": "each",
+      "nutrition": {
+        "calories": 190,
+        "total_fat": 4.5,
+        "saturated_fat": 3.5,
+        "trans_fat": 0,
+        "cholesterol": 5,
+        "sodium": 215,
+        "carbohydrate": 36,
+        "fiber": 1,
+        "total_sugars": 25,
+        "protein": 1.6,
+        "calcium": 11.4,
+        "iron": 6.8,
+        "potassium": 40
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Vanilla Pudding, Yellow Cake, Chocolate Syrup, Water, Whipped Topping, Chocolate Chips"
+    },
     {
       "id": "96587",
       "name": "Chocolate Chip Cookie",
@@ -44,44 +82,6 @@
         "tree_nuts": false
       },
       "ingredients": "Chocolate Chip Cookie (Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Palm oil, Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavor [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Semi-sweet chocolate chips (sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor, milk), Chocolate flavored chips (sugar, fractionated interesterified  vegetable fat [palm kernel and/or palm oils], cocoa powder [processed with alkali], dextrose, soy lecithin, polysorbate 60, sorbitan monostearate, natural flavor, salt, vanilla extract, milk), Water, Eggs, Dextrose, Contains 2% or less of: Molasses, Pregelatinized wheat starch, Baking soda, Salt, Natural and artificial flavors.)"
-    },
-    {
-      "id": "96410",
-      "name": "Crispy Cereal Bar",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "Made with crisp rice cereal and gooey marshmallows - delightful texture and flavor in every bite",
-      "serving": "1/64 cut",
-      "nutrition": {
-        "calories": 160,
-        "total_fat": 5,
-        "saturated_fat": 2,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 85,
-        "carbohydrate": 27,
-        "fiber": 0,
-        "total_sugars": 11,
-        "protein": 1.4,
-        "calcium": 0.5,
-        "iron": 4,
-        "potassium": 15
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": true,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Marshmallow (CORN SYRUP, SUGAR, MODIFIED CORNSTARCH, DEXTROSE, WATER, CONTAINS LESS THAN 2% OF GELATIN, TETRASODIUM PYROPHOSPHATE (WHIPPING AID), NATURAL AND ARTIFICIAL FLAVOR, BLUE 1), Rice Cereal (Rice, sugar, contains 2% or less of salt, malt flavor. Vitamins and Minerals: Iron (ferric phosphate), niacinamide, vitamin B6 (pyridoxine hydrochloride), vitamin B2 (riboflavin), vitamin B1 (thiamin hydrochloride), folic acid, vitamin D3, vitamin B12.), Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Pure Vanilla Extract"
     },
     {
       "id": "96411",
@@ -160,44 +160,6 @@
       "ingredients": "Sugar Cookie, Vanilla Heat and Ice Icing, Orange Marmalade"
     },
     {
-      "id": "96585",
-      "name": "Orange Velvet Whoopie Pie",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "Soft orange velvet cookies sandwiched with a cream cheese filling",
-      "serving": "each",
-      "nutrition": {
-        "calories": 140,
-        "total_fat": 5,
-        "saturated_fat": 3,
-        "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 180,
-        "carbohydrate": 24,
-        "fiber": 0,
-        "total_sugars": 14,
-        "protein": 1.6,
-        "calcium": 0.4,
-        "iron": 0.5,
-        "potassium": 0
-      },
-      "vegan": null,
-      "vegetarian": null,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Yellow Cake, Water, Vanilla Icing, Cream Cheese, Wheat Flour, Red Food Color, Yellow Food Coloring, Pure Vanilla Extract"
-    },
-    {
       "id": "96584",
       "name": "Vanilla Cupcake",
       "station": "Bakery",
@@ -274,6 +236,44 @@
       "ingredients": "Sugar Cookie, Vanilla Heat and Ice Icing"
     },
     {
+      "id": "105645",
+      "name": "Boston Cream Parfait",
+      "station": "Bakery",
+      "period": "Dinner",
+      "description": "Layers of yellow cake , vanilla pudding, chocolate sauce, whipped topping and grated chocolate",
+      "serving": "each",
+      "nutrition": {
+        "calories": 190,
+        "total_fat": 4.5,
+        "saturated_fat": 3.5,
+        "trans_fat": 0,
+        "cholesterol": 5,
+        "sodium": 215,
+        "carbohydrate": 36,
+        "fiber": 1,
+        "total_sugars": 25,
+        "protein": 1.6,
+        "calcium": 11.4,
+        "iron": 6.8,
+        "potassium": 40
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Vanilla Pudding, Yellow Cake, Chocolate Syrup, Water, Whipped Topping, Chocolate Chips"
+    },
+    {
       "id": "96632",
       "name": "Chocolate Chip Cookie",
       "station": "Bakery",
@@ -310,82 +310,6 @@
         "tree_nuts": false
       },
       "ingredients": "Chocolate Chip Cookie (Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Palm oil, Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavor [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Semi-sweet chocolate chips (sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor, milk), Chocolate flavored chips (sugar, fractionated interesterified  vegetable fat [palm kernel and/or palm oils], cocoa powder [processed with alkali], dextrose, soy lecithin, polysorbate 60, sorbitan monostearate, natural flavor, salt, vanilla extract, milk), Water, Eggs, Dextrose, Contains 2% or less of: Molasses, Pregelatinized wheat starch, Baking soda, Salt, Natural and artificial flavors.)"
-    },
-    {
-      "id": "96629",
-      "name": "Cranberry white chocolate cookie",
-      "station": "Bakery",
-      "period": "Dinner",
-      "description": "Cranberry white chocolate cookie",
-      "serving": "each",
-      "nutrition": {
-        "calories": 130,
-        "total_fat": 5.5,
-        "saturated_fat": 3.5,
-        "trans_fat": 0,
-        "cholesterol": 15,
-        "sodium": 93,
-        "carbohydrate": 19,
-        "fiber": 0,
-        "total_sugars": 13,
-        "protein": 1,
-        "calcium": 12.6,
-        "iron": 0.4,
-        "potassium": 20
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": false,
-        "tree_nuts": null
-      },
-      "ingredients": "Wheat Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Unsalted Butter (Pasteurized Cream, Natural Flavoring.), White Chocolate Chips (Sugar, Fractionated Palm Kernel and Hydrogenated Palm Oil, Milk, Nonfat Milk, and Less than 2% of Soy Lecithin, Natural Flavor.), Brown Sugar, Dried Cranberries, Granulated Sugar, Liquid Whole Eggs (WHOLE EGG, CITRIC ACID, 0.15% WATER ADDED AS CARRIER FOR CITRIC ACID. CITRIC ACID ADDED TO PRESERVE COLOR.), Pure Vanilla Extract, Cornstarch, Baking Soda, Salt"
-    },
-    {
-      "id": "96406",
-      "name": "Crispy Cereal Bar",
-      "station": "Bakery",
-      "period": "Dinner",
-      "description": "Made with crisp rice cereal and gooey marshmallows - delightful texture and flavor in every bite",
-      "serving": "1/64 cut",
-      "nutrition": {
-        "calories": 160,
-        "total_fat": 5,
-        "saturated_fat": 2,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 85,
-        "carbohydrate": 27,
-        "fiber": 0,
-        "total_sugars": 11,
-        "protein": 1.4,
-        "calcium": 0.5,
-        "iron": 4,
-        "potassium": 15
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": true,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Marshmallow (CORN SYRUP, SUGAR, MODIFIED CORNSTARCH, DEXTROSE, WATER, CONTAINS LESS THAN 2% OF GELATIN, TETRASODIUM PYROPHOSPHATE (WHIPPING AID), NATURAL AND ARTIFICIAL FLAVOR, BLUE 1), Rice Cereal (Rice, sugar, contains 2% or less of salt, malt flavor. Vitamins and Minerals: Iron (ferric phosphate), niacinamide, vitamin B6 (pyridoxine hydrochloride), vitamin B2 (riboflavin), vitamin B1 (thiamin hydrochloride), folic acid, vitamin D3, vitamin B12.), Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Pure Vanilla Extract"
     },
     {
       "id": "96407",
@@ -462,82 +386,6 @@
         "tree_nuts": null
       },
       "ingredients": "Sugar Cookie, Vanilla Heat and Ice Icing, Orange Marmalade"
-    },
-    {
-      "id": "96626",
-      "name": "Orange Velvet Whoopie Pie",
-      "station": "Bakery",
-      "period": "Dinner",
-      "description": "Soft orange velvet cookies sandwiched with a cream cheese filling",
-      "serving": "each",
-      "nutrition": {
-        "calories": 140,
-        "total_fat": 5,
-        "saturated_fat": 3,
-        "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 180,
-        "carbohydrate": 24,
-        "fiber": 0,
-        "total_sugars": 14,
-        "protein": 1.6,
-        "calcium": 0.4,
-        "iron": 0.5,
-        "potassium": 0
-      },
-      "vegan": null,
-      "vegetarian": null,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Yellow Cake, Water, Vanilla Icing, Cream Cheese, Wheat Flour, Red Food Color, Yellow Food Coloring, Pure Vanilla Extract"
-    },
-    {
-      "id": "96631",
-      "name": "Sugar Cookie",
-      "station": "Bakery",
-      "period": "Dinner",
-      "description": "Sugar cookies with a buttery flavor that’s perfectly balanced by just the right amount of sweetness",
-      "serving": "1 cookie",
-      "nutrition": {
-        "calories": 120,
-        "total_fat": 5,
-        "saturated_fat": 2,
-        "trans_fat": 0,
-        "cholesterol": 5,
-        "sodium": 71,
-        "carbohydrate": 17,
-        "fiber": 0,
-        "total_sugars": 9,
-        "protein": 1.2,
-        "calcium": 2.6,
-        "iron": 0.8,
-        "potassium": 15
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Sugar Cookie (ENRICHED BLEACHED FLOUR (BLEACHED WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, MARGARINE (PALM OIL, WATER, SOYBEAN OIL, CONTAINS 2% OR LESS OF: SALT, MONO- AND DIGLYCERIDES, NATURAL FLAVORS [CONTAINS MILK], CITRIC ACID, VITAMIN A PALMITATE ADDED, BETA CAROTENE [COLOR]), EGGS, CONTAINS 2% OR LESS OF: INVERT SUGAR, SALT, BAKING SODA, DEFATTED SOY FLOUR.)"
     },
     {
       "id": "96630",
@@ -880,44 +728,6 @@
         "tree_nuts": false
       },
       "ingredients": "Pickle Slices (FRESH  CUCUMBERS, WATER, SALT, DISTILLED VINEGAR, CONTAINS LESS THAN 2% OF DRIED  GARLIC, CALCIUM CHLORIDE, SPICE, SODIUM BENZOATE (TO PRESERVE FLAVOR),  MUSTARD SEED, DRIED RED PEPPERS, NATURAL FLAVOR, POLYSORBATE 80, OLEORESIN  TURMERIC)"
-    },
-    {
-      "id": "96462",
-      "name": "Egg Salad",
-      "station": "Deli",
-      "period": "Lunch",
-      "description": "Chopped eggs and celery blended with a creamy mayonnaise dressing",
-      "serving": "1/4 cup",
-      "nutrition": {
-        "calories": 130,
-        "total_fat": 11.5,
-        "saturated_fat": 2.5,
-        "trans_fat": 0,
-        "cholesterol": 145,
-        "sodium": 138,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 1,
-        "protein": 4.9,
-        "calcium": 24,
-        "iron": 0.5,
-        "potassium": 75
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": true,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Hardboiled Egg (Eggs), Mayonnaise (SOYBEAN OIL, DISTILLED VINEGAR, EGG YOLK, WATER, HIGH FRUCTOSE CORN SYRUP, CONTAINS LESS THAN 2% OF SALT, MUSTARD BRAN, CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR)), Celery, Kosher Salt, Black Pepper, Ground Mustard"
     },
     {
       "id": "96603",
@@ -1832,44 +1642,6 @@
       "ingredients": "Banana Peppers (Banana Peppers, Water, Distilled Vinegar, Salt, Calcium Chloride (Firming Agent), Sodium Benzoate (Preservative), Sodium Bisulfite (To Retain Color), FD&C Yellow #5, and Turmeric (For Color).)"
     },
     {
-      "id": "96650",
-      "name": "Black Bean Hummus",
-      "station": "Deli",
-      "period": "Dinner",
-      "description": "Creamy dip of black beans, tahini, lemon juice, garlic, oil, cumin and cayenne pepper",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 190,
-        "total_fat": 7.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 224,
-        "carbohydrate": 23,
-        "fiber": 6,
-        "total_sugars": 1,
-        "protein": 8.7,
-        "calcium": 93.1,
-        "iron": 2.7,
-        "potassium": 530
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": true,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Black Beans, Lemon Juice, Tahini (SESAME SEEDS.), Garlic, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Cumin, Cayenne Pepper"
-    },
-    {
       "id": "96419",
       "name": "Cheddar Cheese",
       "station": "Deli",
@@ -1982,44 +1754,6 @@
         "tree_nuts": false
       },
       "ingredients": "Pickle Slices (FRESH  CUCUMBERS, WATER, SALT, DISTILLED VINEGAR, CONTAINS LESS THAN 2% OF DRIED  GARLIC, CALCIUM CHLORIDE, SPICE, SODIUM BENZOATE (TO PRESERVE FLAVOR),  MUSTARD SEED, DRIED RED PEPPERS, NATURAL FLAVOR, POLYSORBATE 80, OLEORESIN  TURMERIC)"
-    },
-    {
-      "id": "96424",
-      "name": "Egg Salad",
-      "station": "Deli",
-      "period": "Dinner",
-      "description": "Chopped eggs and celery blended with a creamy mayonnaise dressing",
-      "serving": "1/4 cup",
-      "nutrition": {
-        "calories": 130,
-        "total_fat": 11.5,
-        "saturated_fat": 2.5,
-        "trans_fat": 0,
-        "cholesterol": 145,
-        "sodium": 138,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 1,
-        "protein": 4.9,
-        "calcium": 24,
-        "iron": 0.5,
-        "potassium": 75
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": true,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Hardboiled Egg (Eggs), Mayonnaise (SOYBEAN OIL, DISTILLED VINEGAR, EGG YOLK, WATER, HIGH FRUCTOSE CORN SYRUP, CONTAINS LESS THAN 2% OF SALT, MUSTARD BRAN, CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR)), Celery, Kosher Salt, Black Pepper, Ground Mustard"
     },
     {
       "id": "96649",
@@ -4801,7 +4535,7 @@
       "station": "Omelet",
       "period": "Breakfast",
       "description": "Ready-to-use blended eggs",
-      "serving": "1/4 cup",
+      "serving": "2 ozw",
       "nutrition": {
         "calories": 80,
         "total_fat": 5.5,
@@ -4813,7 +4547,7 @@
         "fiber": 0,
         "total_sugars": 0,
         "protein": 7.1,
-        "calcium": 31.7,
+        "calcium": 31.6,
         "iron": 1,
         "potassium": 80
       },
@@ -5974,82 +5708,6 @@
       "ingredients": "Mushrooms"
     },
     {
-      "id": "96496",
-      "name": "Barbecue Sauce",
-      "station": "Pasta",
-      "period": "Lunch",
-      "description": "Barbecue sauce",
-      "serving": "2 tablespoon",
-      "nutrition": {
-        "calories": 70,
-        "total_fat": 0,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 289,
-        "carbohydrate": 18,
-        "fiber": 0,
-        "total_sugars": 16,
-        "protein": 0.3,
-        "calcium": 4.2,
-        "iron": 0.1,
-        "potassium": 100
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Barbecue Sauce (HIGH FRUCTOSE CORN SYRUP, DISTILLED VINEGAR, TOMATO PASTE, MODIFIED CORN STARCH, CONTAINS LESS THAN 2% OF SALT, PINEAPPLE JUICE CONCENTRATE, NATURAL SMOKE FLAVOR, SPICE, CARAMEL COLOR, MOLASSES, SODIUM BENZOATE (PRESERVATIVE), GARLIC,* MUSTARD FLOUR, CORN SYRUP, SUGAR, TAMARIND, NATURAL FLAVOR, CELERY SEED. *DRIED.)"
-    },
-    {
-      "id": "96553",
-      "name": "BBQ Spiced Shredded Chicken",
-      "station": "Pasta",
-      "period": "Lunch",
-      "description": "Braised chicken thigh meat simmered in BBQ spices and shredded",
-      "serving": "3 ozw",
-      "nutrition": {
-        "calories": 110,
-        "total_fat": 4.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 75,
-        "sodium": 406,
-        "carbohydrate": 1,
-        "fiber": 0,
-        "total_sugars": 0,
-        "protein": 16,
-        "calcium": 1.7,
-        "iron": 0.8,
-        "potassium": 5
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Chicken Thigh, Water, Canola Oil, Kosher Salt, Granulated Sugar, Paprika, Chili Powder, Garlic Powder, Black Pepper, Cayenne Pepper"
-    },
-    {
       "id": "96690",
       "name": "French Fried Onions",
       "station": "Pasta",
@@ -6086,6 +5744,44 @@
         "tree_nuts": false
       },
       "ingredients": "French Fried Onions (ONIONS, PALM OIL, WHEAT FLOUR, DEXTROSE & SALT.)"
+    },
+    {
+      "id": "105641",
+      "name": "Grilled Italian Sausage",
+      "station": "Pasta",
+      "period": "Lunch",
+      "description": "Grilled sliced Italian sausage",
+      "serving": "1/4 cup",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 14.5,
+        "saturated_fat": 5,
+        "trans_fat": 0,
+        "cholesterol": 40,
+        "sodium": 345,
+        "carbohydrate": 2,
+        "fiber": 0,
+        "total_sugars": 1,
+        "protein": 8,
+        "calcium": 9.6,
+        "iron": 0.6,
+        "potassium": 140
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Italian Sausage"
     },
     {
       "id": "96598",
@@ -6430,26 +6126,26 @@
       "ingredients": "Cinnamon Roll (ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR,   NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR,   PALM OIL, MARGARINE (PALM OIL, WATER, SOYBEAN OIL, SALT, MONO AND   DIGLYCERIDES, SOY LECITHIN, NATURAL FLAVOR, BETA CAROTENE COLOR, VITAMIN A   PALMITATE), SOYBEAN OIL, HIGH FRUCTOSE CORN SYRUP, YEAST, CINNAMON,   MONOGLYCERIDES, WHEAT PROTEIN ISOLATE, SODIUM CASEINATE, MODIFIED CORN   STARCH, DATEM, GLUCONO DELTA-LACTONE, BAKING SODA, SALT, SODIUM ACID   PYROPHOSPHATE, MOLASSES, NATURAL FLAVOR, ASCORBIC ACID. CONTAINS WHEAT, MILK AND SOY INGREDIENTS. ), Cream Cheese Icing (Sugar, Cream Cheese (Pasteurized Milk and Cream, Salt, Carob Bean Gum, Cheese Culture), Vegetable Shortening (Palm Oil, Canola Oil, Mono- and Diglycerides, Polysorbate 60), Dextrose. Contains 2% or less of each of the following: Cream Cheese Powder (Cream Cheese Solids [Cream, Nonfat Milk, Salt, Sodium Alginate, Lactic Acid], Corn Syrup Solids, Sodium Caseinate [Milk], Natural Flavor), Corn Starch, Soybean Oil, Salt, Natural Flavor, Benzoic Acid (Preservative), Polysorbate 60, Propyl Gallate (Antioxidant), Beta Carotene (Color).)"
     },
     {
-      "id": "96567",
-      "name": "Pumpkin Cream Muffin",
+      "id": "105545",
+      "name": "Maple Spice Mini Muffin",
       "station": "Pizza",
       "period": "Breakfast",
-      "description": "Freshly baked pumpkin muffin with cream cheese filling",
+      "description": "Freshly baked maple-flavored muffin with cinnamon and allspice",
       "serving": "1 muffin",
       "nutrition": {
-        "calories": 70,
+        "calories": 80,
         "total_fat": 2,
         "saturated_fat": 1,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 104,
-        "carbohydrate": 12,
+        "sodium": 115,
+        "carbohydrate": 14,
         "fiber": 0,
-        "total_sugars": 7,
+        "total_sugars": 8,
         "protein": 0.7,
-        "calcium": 6.8,
-        "iron": 0.4,
-        "potassium": 30
+        "calcium": 6,
+        "iron": 0.3,
+        "potassium": 20
       },
       "vegan": false,
       "vegetarian": true,
@@ -6465,7 +6161,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Variety Muffin Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN,  IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, MODIFIED CORN STARCH, MODIFIED WHEY. CONTAINS  2% OR LESS OF: LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, MONO AND  DIGLYCERIDES, SALT, EGGS WITH SODIUM SILICOALUMINATE, XANTHAN GUM, NONFAT MILK, NATURAL FLAVOR, SOY FLOUR.), Water, Canned Pumpkin, Cream Cheese (Pasteurized Milk And Cream, Whey Protein Concentrate, Modified Food Starch, Salt, Cheese Culture, Guar Gum, Lactic Acid, Carob Bean Gum, Xanthan Gum, Natamycin (a Natural Mold Inhibitor)), Granulated Sugar, Cinnamon"
+      "ingredients": "Variety Muffin Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN,  IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, MODIFIED CORN STARCH, MODIFIED WHEY. CONTAINS  2% OR LESS OF: LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, MONO AND  DIGLYCERIDES, SALT, EGGS WITH SODIUM SILICOALUMINATE, XANTHAN GUM, NONFAT MILK, NATURAL FLAVOR, SOY FLOUR.), Water, Pancake Syrup  (CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, WATER, CELLULOSE GUM, CARAMEL COLOR, SALT, NATURAL AND ARTIFICIAL FLAVOR, SODIUM BENZOATE AND SORBIC ACID (PRESERVATIVES), SODIUM HEXAMETAPHOSPHATE.), Cinnamon, Allspice"
     },
     {
       "id": "96471",
@@ -6620,6 +6316,44 @@
       "ingredients": "All Purpose Flour, Mozzarella Cheese, Water, Pizza Sauce, Vegetable Oil Blend, Kosher Salt, Granulated Sugar, Yeast"
     },
     {
+      "id": "105643",
+      "name": "Garlic Herb Breadstick",
+      "station": "Pizza",
+      "period": "Lunch",
+      "description": "Freshly baked garlic herb breadstick",
+      "serving": "each",
+      "nutrition": {
+        "calories": 200,
+        "total_fat": 12.5,
+        "saturated_fat": 2,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 260,
+        "carbohydrate": 19,
+        "fiber": 1,
+        "total_sugars": 1,
+        "protein": 3,
+        "calcium": 1.9,
+        "iron": 1.1,
+        "potassium": 0
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": true,
+        "eggs": false,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Breadstick (ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR,NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER,LIQUID MARGARINE (SOYBEAN OIL, WATER, SALT, HYDROGENATED SOYBEAN OIL, MONO ANDDIGLYCERIDES, SOYBEAN LECITHIN (SOY), SODIUM BENZOATE (PRESERVATIVES),ARTIFICIAL BUTTER FLAVOR, COLORED WITH BETA CAROTINE, VITAMIN A PALMITATEADDED), WATER, LIQUID SUGAR, GARLIC, SOYBEAN OIL, SALT (SALT, YELLOW PRUSSIATEOF SODA), MONOGLYCERIDES (WATER, MONOGLYCERIDES AND 2% OR LESS OF EACH OF THEFOLLOWING: PRESERVATIVES (PROPIONIC ACID, PHOSPHORIC ACID), DRIED OREGANO,CALCIUM PROPIONATE, DOUGH CONDITIONER (WHEAT FLOUR, ASCORBIC ACID, ENZYMES),SALT, DRY YEAST (INACTIVE), VEGETABLE OIL BLEND (SOYBEAN OIL, SOY LECITHIN)), Extra Virgin Olive Oil, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Asiago Cheese (Parmesan Cheese (Pasteurized Part-Skim Milk, Cheese Culture, Salt, Enzymes). Anti-Caking Blend (Potato Starch, Powdered Cellulose).), Italian Seasoning (Spices (including Thyme and Oregano).), Garlic Powder, Black Pepper"
+    },
+    {
       "id": "96691",
       "name": "Marinara Sauce",
       "station": "Pizza",
@@ -6694,44 +6428,6 @@
         "tree_nuts": null
       },
       "ingredients": "All Purpose Flour, Mozzarella Cheese, Water, Tomatoes, Pork Sausage Topping, Water, Vegetable Oil Blend, Extra Virgin Olive Oil, Kosher Salt, Granulated Sugar, Yeast, Granulated Sugar, Kosher Salt, Black Pepper, Garlic Powder, Dried Oregano"
-    },
-    {
-      "id": "96596",
-      "name": "Whole Grain Garlic Toast",
-      "station": "Pizza",
-      "period": "Lunch",
-      "description": "Whole grain garlic toast",
-      "serving": "each",
-      "nutrition": {
-        "calories": 120,
-        "total_fat": 4.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 115,
-        "carbohydrate": 16,
-        "fiber": 2,
-        "total_sugars": 1,
-        "protein": 3,
-        "calcium": 10,
-        "iron": 1,
-        "potassium": 130
-      },
-      "vegan": null,
-      "vegetarian": null,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Garlic Toast "
     },
     {
       "id": "96640",
@@ -9090,44 +8786,6 @@
       "ingredients": "Green Beans, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Black Pepper"
     },
     {
-      "id": "96611",
-      "name": "Herb Roasted Red Potatoes",
-      "station": "Rotisserie/Made Without Gluten",
-      "period": "Lunch",
-      "description": "Diced roasted red potatoes tossed with rosemary, thyme and marjoram",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 80,
-        "total_fat": 1.5,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 110,
-        "carbohydrate": 17,
-        "fiber": 2,
-        "total_sugars": 1,
-        "protein": 2,
-        "calcium": 13.6,
-        "iron": 0.9,
-        "potassium": 470
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Red Potato, Canola Oil, Kosher Salt, Dried Rosemary, Black Pepper, Dried Thyme Leaf, Dried Marjoram Leaf"
-    },
-    {
       "id": "96612",
       "name": "Pepper Rotisserie Chicken",
       "station": "Rotisserie/Made Without Gluten",
@@ -9164,6 +8822,44 @@
         "tree_nuts": false
       },
       "ingredients": "Chicken, Black Pepper Blend (SPICES (INCLUDING BLACK PEPPER, WHITE PEPPER, RED PEPPER), SALT, GARLIC, ONION, RED AND GREEN BELL PEPPER, CHILI PEPPER, CITRIC ACID, NATURAL FLAVOR, EXTRACTIVES OF CAPSICUM & JALAPEÑO PEPPER.)"
+    },
+    {
+      "id": "105644",
+      "name": "Seasoned Rice",
+      "station": "Rotisserie/Made Without Gluten",
+      "period": "Lunch",
+      "description": "Long grain white rice seasoned with salt and pepper",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 130,
+        "total_fat": 1,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 71,
+        "carbohydrate": 27,
+        "fiber": 1,
+        "total_sugars": 0,
+        "protein": 2.8,
+        "calcium": 23.6,
+        "iron": 1,
+        "potassium": 55
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Water, White Rice, Canola Oil, Kosher Salt, Black Pepper"
     },
     {
       "id": "96656",
@@ -10152,44 +9848,6 @@
         "tree_nuts": false
       },
       "ingredients": "Brussel Sprouts, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic, Lemon Zest, Kosher Salt, Black Pepper"
-    },
-    {
-      "id": "96500",
-      "name": "Sweet Chili Sauce",
-      "station": "Traditions",
-      "period": "Lunch",
-      "description": "Sweet   & spicy sauce",
-      "serving": "2 tablespoon",
-      "nutrition": {
-        "calories": 45,
-        "total_fat": 0,
-        "saturated_fat": 0,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 101,
-        "carbohydrate": 11,
-        "fiber": 0,
-        "total_sugars": 10,
-        "protein": 0.1,
-        "calcium": 6.9,
-        "iron": 0,
-        "potassium": 15
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Sweet Chili Sauce (WATER, SUGAR, RED WINE VINEGAR, RED  BELL PEPPERS (RED BELL PEPPERS, VINEGAR, SALT, POTASSIUM SORBATE AND SODIUM  BENZOATE [PRESERVATIVES], CALCIUM CHLORIDE), JALAPENO PEPPERS (RED JALAPENO PEPPERS, VINEGAR, WATER, SALT,  CALCIUM CHLORIDE, POTASSIUM SORBATE [PRESERVATIVE], CAPSICUM), MODIFIED FOOD  STARCH, 2% OR LESS OF SPICE, DRIED GARLIC, XANTHAN GUM, SALT.)"
     },
     {
       "id": "96580",
