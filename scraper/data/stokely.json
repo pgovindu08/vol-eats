@@ -4,8 +4,8 @@
   "serviceAreaId": 116094,
   "source": "https://dining.utk.edu/vendor/stokely-dining-hall/",
   "date": "2026-12-04",
-  "scrapedAt": "2026-12-04T17:01:48.350Z",
-  "itemCount": 295,
+  "scrapedAt": "2026-12-05T00:59:40.731Z",
+  "itemCount": 296,
   "items": [
     {
       "id": "105642",
@@ -120,6 +120,44 @@
         "tree_nuts": null
       },
       "ingredients": "Brownie Mix, Icing, Water"
+    },
+    {
+      "id": "105691",
+      "name": "Maple Spice Mini Muffin",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Freshly baked maple-flavored muffin with cinnamon and allspice",
+      "serving": "1 muffin",
+      "nutrition": {
+        "calories": 80,
+        "total_fat": 2,
+        "saturated_fat": 1,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 115,
+        "carbohydrate": 14,
+        "fiber": 0,
+        "total_sugars": 8,
+        "protein": 0.7,
+        "calcium": 6,
+        "iron": 0.3,
+        "potassium": 20
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Variety Muffin Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN,  IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, MODIFIED CORN STARCH, MODIFIED WHEY. CONTAINS  2% OR LESS OF: LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, MONO AND  DIGLYCERIDES, SALT, EGGS WITH SODIUM SILICOALUMINATE, XANTHAN GUM, NONFAT MILK, NATURAL FLAVOR, SOY FLOUR.), Water, Pancake Syrup  (CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, WATER, CELLULOSE GUM, CARAMEL COLOR, SALT, NATURAL AND ARTIFICIAL FLAVOR, SODIUM BENZOATE AND SORBIC ACID (PRESERVATIVES), SODIUM HEXAMETAPHOSPHATE.), Cinnamon, Allspice"
     },
     {
       "id": "96582",
@@ -8900,44 +8938,6 @@
       "ingredients": "Water, Whole Grain Brown Rice, Onion, Green Bell Pepper, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Red Bell Pepper, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Italian Seasoning (Spices (including Thyme and Oregano).)"
     },
     {
-      "id": "96655",
-      "name": "Grilled Green Beans",
-      "station": "Rotisserie/Made Without Gluten",
-      "period": "Dinner",
-      "description": "Grilled fresh green beans seasoned with black pepper",
-      "serving": "1/4 ozw",
-      "nutrition": {
-        "calories": 50,
-        "total_fat": 2.5,
-        "saturated_fat": 0.5,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 5,
-        "carbohydrate": 6,
-        "fiber": 2,
-        "total_sugars": 3,
-        "protein": 1.6,
-        "calcium": 33,
-        "iron": 0.9,
-        "potassium": 190
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Green Beans, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Black Pepper"
-    },
-    {
       "id": "96657",
       "name": "Pepper Rotisserie Chicken",
       "station": "Rotisserie/Made Without Gluten",
@@ -8974,6 +8974,44 @@
         "tree_nuts": false
       },
       "ingredients": "Chicken, Black Pepper Blend (SPICES (INCLUDING BLACK PEPPER, WHITE PEPPER, RED PEPPER), SALT, GARLIC, ONION, RED AND GREEN BELL PEPPER, CHILI PEPPER, CITRIC ACID, NATURAL FLAVOR, EXTRACTIVES OF CAPSICUM & JALAPEÑO PEPPER.)"
+    },
+    {
+      "id": "105693",
+      "name": "Roasted Root Vegetables",
+      "station": "Rotisserie/Made Without Gluten",
+      "period": "Dinner",
+      "description": "Oven-roasted fresh carrots, turnips and parsnips",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 70,
+        "total_fat": 2.5,
+        "saturated_fat": 0.5,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 204,
+        "carbohydrate": 11,
+        "fiber": 3,
+        "total_sugars": 4,
+        "protein": 1.1,
+        "calcium": 40.5,
+        "iron": 0.4,
+        "potassium": 330
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Turnips, Carrots, Parsnips, Celery, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt"
     },
     {
       "id": "96560",
@@ -9888,26 +9926,26 @@
       "ingredients": "Water, Basmati Rice, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Kosher Salt, Turmeric"
     },
     {
-      "id": "96625",
-      "name": "Capri Blend Vegetables",
+      "id": "105692",
+      "name": "Baby  Bok Choy",
       "station": "Traditions",
       "period": "Dinner",
-      "description": "Steamed fresh carrots, whole green beans and zucchini and yellow squash",
-      "serving": "1/2 cup",
+      "description": "Steamed baby bok choy",
+      "serving": "3 piece",
       "nutrition": {
-        "calories": 20,
+        "calories": 15,
         "total_fat": 0,
         "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 15,
-        "carbohydrate": 4,
+        "sodium": 68,
+        "carbohydrate": 2,
         "fiber": 1,
-        "total_sugars": 2,
-        "protein": 0.9,
-        "calcium": 18.9,
-        "iron": 0.4,
-        "potassium": 180
+        "total_sugars": 1,
+        "protein": 1.6,
+        "calcium": 109.4,
+        "iron": 0.8,
+        "potassium": 260
       },
       "vegan": true,
       "vegetarian": true,
@@ -9923,7 +9961,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Green Beans, Carrots, Squash Zucchini, Squash"
+      "ingredients": "Bok Choy"
     },
     {
       "id": "96622",
