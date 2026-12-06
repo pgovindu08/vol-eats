@@ -4,7 +4,7 @@
   "serviceAreaId": 116094,
   "source": "https://dining.utk.edu/vendor/stokely-dining-hall/",
   "date": "2026-12-06",
-  "scrapedAt": "2026-12-06T13:33:18.098Z",
+  "scrapedAt": "2026-12-06T21:53:53.644Z",
   "itemCount": 270,
   "items": [
     {
@@ -8444,26 +8444,26 @@
       "ingredients": "Monterey Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, Annatto [Color] If Colored). Potato Starch And Powdered Cellulose Added To Prevent Caking.)"
     },
     {
-      "id": "105839",
-      "name": "Cheesy  Chicken Tortilla Soup",
+      "id": "105895",
+      "name": "Broccoli  Cheddar Soup",
       "station": "Soup",
       "period": "Lunch",
-      "description": "A rich tomato and cheese broth loaded with chicken and Mexican spices",
+      "description": "Fresh cut broccoli and seasonings simmered in a velvety smooth cheese sauce",
       "serving": "6 fl oz",
       "nutrition": {
-        "calories": null,
-        "total_fat": null,
-        "saturated_fat": null,
-        "trans_fat": null,
-        "cholesterol": null,
-        "sodium": null,
-        "carbohydrate": null,
-        "fiber": null,
-        "total_sugars": null,
-        "protein": null,
-        "calcium": null,
-        "iron": null,
-        "potassium": null
+        "calories": 190,
+        "total_fat": 13,
+        "saturated_fat": 7.5,
+        "trans_fat": 0,
+        "cholesterol": 35,
+        "sodium": 1083,
+        "carbohydrate": 11,
+        "fiber": 1,
+        "total_sugars": 4,
+        "protein": 7.4,
+        "calcium": 222.2,
+        "iron": 0.5,
+        "potassium": 180
       },
       "vegan": false,
       "vegetarian": false,
@@ -8473,13 +8473,13 @@
         "fish": false,
         "milk": true,
         "wheat": false,
-        "gluten": null,
+        "gluten": false,
         "peanut": false,
         "sesame": false,
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Chicken Cheese Tortilla Soup (WATER, DICED TOMATOES IN TOMATO JUICE, TOMATO PUREE (WATER, TOMATO PASTE), WHITE CHICKEN MEAT, COOKED KIDNEY BEANS, CORN, CARROTS, GREEN CHILI PEPPERS, COOKED GARBANZO BEANS, ONIONS, MODIFIED FOOD STARCH, CONTAINS LESS THAN 2% OF: CORN TORTILLA (CORN, WATER), SALT, CHICKEN MEAT INCLUDING CHICKEN JUICES, CHICKEN FAT, WHITE CORN FLOUR, JALAPENO PEPPERS, SPICES, YEAST EXTRACT, FLAVORING, POTATO STARCH, SUGAR, GARLIC**, RECONSTITUTED SKIM MILK, CILANTRO, TURMERIC, DISODIUM INOSINATE, DISODIUM GUANYLATE, CARRAGEENAN, CHICKEN**, CELERY SEED, GARLIC POWDER, ONION POWDER. **DRIED)"
+      "ingredients": "Broccoli Cheddar Cheese Soup (Water, Broccoli, Pasteurized Processed Cheddar Cheese (Cheddar Cheese [Pasteurized Milk, Cheese Culture, Salt, Enzymes], Water, Sodium Phosphate, Milkfat, Salt, Apocarotenal [Color]), Pasteurized Process Cheese Spread (American Cheese [Cultured Milk, Salt, Enzymes], Water, Whey, Sodium Phosphate, Whey Protein Concentrate, Skim Milk, Salt, Milkfat, Artificial Color), Heavy Cream, Yellow Onions, Modified Food Starch, Broccoli Puree, Contains less than 2% of Salt, Cooked Chicken Meat, Sugar, Chicken Fat, Yeast Extract, Chicken Stock, Sodium Phosphate, Mono- and Diglycerides, Whey Powder, Hydrolyzed Corn Protein, Powdered Butter Blend (Whey Solids, Enzyme Modified Butter, Maltodextrin, Salt, Dehydrated Butter, Guar Gum, Annatto [Color], Turmeric [Color]), Onion Powder, Disodium Inosinate and Disodium Guanylate, Turmeric, Natural Flavor, Yellow 5, Red 40.)"
     },
     {
       "id": "97141",
