@@ -4,8 +4,8 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-12-05",
-  "scrapedAt": "2026-12-05T20:32:26.670Z",
-  "itemCount": 269,
+  "scrapedAt": "2026-12-06T03:16:47.139Z",
+  "itemCount": 268,
   "items": [
     {
       "id": "98198",
@@ -350,44 +350,6 @@
       "ingredients": "Bagel (POPPY BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, POPPY SEEDS, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE. ONION BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, MINCED ONIONS, CONTAINS LESS THAN 2% OF THE FOLLOWING: SALT, YEAST, WHEAT GLUTEN, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME.PLAIN BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR CONTAINS 2% OR LESS OF THE FOLLOWING: SALT, YEAST, VITAL WHEAT GLUTEN, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME. CINNAMON RAISIN BAGEL- WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, RAISINS, BROWN SUGAR, CINNAMON FLAVOR BITS (SUGAR, WHEAT FLOUR, CINNAMON AND SOYBEAN OIL), YEAST, SALT, WHEAT GLUTEN, DOUGH CONDITIONER (ENRICHED WHEAT FLOUR [WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID] WHEAT GLUTEN AND 2% OR LESS OF EACH OF THE FOLLOWING; CANOLA OIL, ASCORBIC ACID, ENZYMES, SALT), CARAMEL COLOR, CINNAMON, SUGAR CANE MOLASSES, VINEGAR, SESAME. SESAME BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, SESAME SEEDS, CONTAINS 2% OF LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE.)"
     },
     {
-      "id": "105776",
-      "name": "Bananaberry Mini Muffin",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "Freshly baked muffin with bananas and blueberries",
-      "serving": "1 muffin",
-      "nutrition": {
-        "calories": 80,
-        "total_fat": 2,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 112,
-        "carbohydrate": 16,
-        "fiber": 0,
-        "total_sugars": 9,
-        "protein": 0.8,
-        "calcium": 5.8,
-        "iron": 0.4,
-        "potassium": 45
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Variety Muffin Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN,  IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, MODIFIED CORN STARCH, MODIFIED WHEY. CONTAINS  2% OR LESS OF: LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, MONO AND  DIGLYCERIDES, SALT, EGGS WITH SODIUM SILICOALUMINATE, XANTHAN GUM, NONFAT MILK, NATURAL FLAVOR, SOY FLOUR.), Water, Banana, Blueberries, Granulated Sugar"
-    },
-    {
       "id": "98352",
       "name": "Chocolate Chip Cookie",
       "station": "Bakery",
@@ -462,44 +424,6 @@
         "tree_nuts": false
       },
       "ingredients": "Brownie Mix (SUGAR, ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL, COCOA PROCESSEDWITH ALKALI, SOYBEAN OIL. CONTAINS 2% OR LESS OF: CORN STARCH, EGG WHITE, SALT, LEAVENING (BAKING SODA, MONOCALCIUM PHOSPHATE), NATURAL FLAVOR, SOY FLOUR, NONFAT MILK.), Chocolate Chip Cookie (Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Palm oil, Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavor [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Semi-sweet chocolate chips (sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor, milk), Chocolate flavored chips (sugar, fractionated interesterified  vegetable fat [palm kernel and/or palm oils], cocoa powder [processed with alkali], dextrose, soy lecithin, polysorbate 60, sorbitan monostearate, natural flavor, salt, vanilla extract, milk), Water, Eggs, Dextrose, Contains 2% or less of: Molasses, Pregelatinized wheat starch, Baking soda, Salt, Natural and artificial flavors.), Water"
-    },
-    {
-      "id": "105777",
-      "name": "Cranberry Orange Scone",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "Freshly baked scone with fresh cranberries and orange zest drizzled with vanilla icing",
-      "serving": "each",
-      "nutrition": {
-        "calories": 140,
-        "total_fat": 5,
-        "saturated_fat": 3,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 261,
-        "carbohydrate": 21,
-        "fiber": 1,
-        "total_sugars": 6,
-        "protein": 1.5,
-        "calcium": 39.4,
-        "iron": 1,
-        "potassium": 5
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Buttermilk Biscuit Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL, LEAVENING (BAKING SODA, SODIUM ALUMINUM PHOSPHATE, MONOCALCIUM PHOSPHATE), SALT, BUTTERMILK, DEXTROSE, SOY FLOUR, EGG.), Water, Cranberries, Vanilla Icing (SUGAR, PALM OIL, WATER, CORN SYRUP, CORN STARCH. CONTAINS 2% OR LESS OF: SALT,MONOGLYCERIDES, YELLOWS 5 ; 6 AND OTHER COLOR ADDED, POLYSORBATE 60, POTASSIUM SORBATE (PRESERVATIVE), NATURALAND ARTIFICIAL FLAVOR, SODIUM STEAROYL LACTYLATE, SODIUM ACID PYROPHOSPHATE, CITRIC ACID, NONFAT MILK.), Granulated Sugar, Orange Zest"
     },
     {
       "id": "98351",
@@ -614,44 +538,6 @@
         "tree_nuts": null
       },
       "ingredients": "Yellow Cake, Water, Cream Cheese, Vanilla Icing, Wheat Flour, Red Food Color, Yellow Food Coloring, Pure Vanilla Extract"
-    },
-    {
-      "id": "105775",
-      "name": "Powdered Sugar Donut Bites",
-      "station": "Bakery",
-      "period": "Lunch",
-      "description": "Freshly baked donut bites coated with powdered sugar",
-      "serving": "4 each",
-      "nutrition": {
-        "calories": 210,
-        "total_fat": 12,
-        "saturated_fat": 5.5,
-        "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 302,
-        "carbohydrate": 23,
-        "fiber": 0,
-        "total_sugars": 10,
-        "protein": 2.2,
-        "calcium": 6.6,
-        "iron": 1.2,
-        "potassium": 40
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": true,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Donut Holes (ENRICHED UNBLEACHED WHEAT FLOUR (WHEAT FLOUR,NIACIN, REDUCED IRON, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID),PALM OIL, SUGAR, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF THEFOLLOWING: DEFATTED SOY FLOUR, EGG YOLKS, LEAVENING (SODIUM ACIDPYROPHOSPHATE, BAKING SODA), DEXTROSE, WHEAT STARCH, SALT, SKIM MILK,MODIFIED WHEAT STARCH, POTATO FLOUR, ARTIFICIAL FLAVOR, SODIUM STEAROYLLACTYLATE.), Powdered Sugar"
     },
     {
       "id": "98285",
@@ -1528,34 +1414,34 @@
       "ingredients": "Turkey, Water, Ground Beef, Reduced Fat Milk, Mushrooms, Onion, Bread Crumbs, Margarine, Water, Wheat Flour, Egg Whites, Beef Base, Onion, Garlic, Worcestershire Sauce, Parsley, Beef Base, Vegetable Oil Blend, Ground Mustard, Kosher Salt, Kosher Salt, Black Pepper, Black Pepper, Garlic Powder, Dried Thyme Leaf"
     },
     {
-      "id": "105346",
-      "name": "Scallion Mashed Potatoes",
+      "id": "105827",
+      "name": "Seasoned Rice",
       "station": "Entree",
       "period": "Dinner",
-      "description": "Mashed red potatoes with scallions",
+      "description": "Long grain white rice seasoned with salt and pepper",
       "serving": "1/2 cup",
       "nutrition": {
-        "calories": 100,
-        "total_fat": 3.5,
-        "saturated_fat": 2,
+        "calories": 130,
+        "total_fat": 1,
+        "saturated_fat": 0,
         "trans_fat": 0,
-        "cholesterol": 10,
-        "sodium": 94,
-        "carbohydrate": 17,
-        "fiber": 2,
-        "total_sugars": 2,
-        "protein": 2.4,
-        "calcium": 29.7,
-        "iron": 0.8,
-        "potassium": 480
+        "cholesterol": 0,
+        "sodium": 71,
+        "carbohydrate": 27,
+        "fiber": 1,
+        "total_sugars": 0,
+        "protein": 2.8,
+        "calcium": 23.6,
+        "iron": 1,
+        "potassium": 55
       },
-      "vegan": false,
+      "vegan": true,
       "vegetarian": true,
       "contains": {
         "soy": false,
         "eggs": false,
         "fish": false,
-        "milk": true,
+        "milk": false,
         "wheat": false,
         "gluten": false,
         "peanut": false,
@@ -1563,7 +1449,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Red Potato, Whole Milk, Green Onion, Unsalted Butter (Pasteurized Cream, Natural Flavoring.), Kosher Salt, Black Pepper"
+      "ingredients": "Water, White Rice, Canola Oil, Kosher Salt, Black Pepper"
     },
     {
       "id": "105762",
@@ -2590,6 +2476,44 @@
         "tree_nuts": false
       },
       "ingredients": "Onion Rings (Onions, Bleached Enriched Wheat Flour (Wheat  Flour, Niacin, Ferrous Sulfate, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Vegetable Oil (Soybean And/or Canola Oil), Yellow Corn Flour, Modified Corn Starch. Contains 2% or less of Dextrose, Guar Gum, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Sodium Aluminum Phosphate), Mono- and Diglycerides, Oleoresin Paprika (color), Salt, Sorbitol, Spices, Sugar, Whey.)"
+    },
+    {
+      "id": "105823",
+      "name": "Grilled Reuben",
+      "station": "Grill",
+      "period": "Dinner",
+      "description": "Corned beef, sauerkraut & Swiss cheese on marble rye",
+      "serving": "1/2 sandwich",
+      "nutrition": {
+        "calories": 260,
+        "total_fat": 22,
+        "saturated_fat": 9,
+        "trans_fat": 0.5,
+        "cholesterol": 40,
+        "sodium": 690,
+        "carbohydrate": 22,
+        "fiber": 2,
+        "total_sugars": 2,
+        "protein": 11.1,
+        "calcium": 118.3,
+        "iron": 1.8,
+        "potassium": 210
+      },
+      "vegan": false,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": true,
+        "fish": null,
+        "milk": true,
+        "wheat": true,
+        "gluten": null,
+        "peanut": null,
+        "sesame": true,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Rye Bread, Corned Beef, Sauerkraut, Ranch Dressing, Unsalted Butter, Swiss Cheese, Ketchup, Sweet Pickle Relish, Onion"
     },
     {
       "id": "98401",
@@ -5632,44 +5556,6 @@
       "ingredients": "Vanilla Non-Fat Yogurt (CULTURED GRADE A REDUCED FAT MILK, CANE SUGAR,  WATER, MODIFIED FOOD STARCH, NATURAL FLAVORS, VEGETABLE JUICE (FOR COLOR),  AGAR AGAR, CITRIC ACID, POTASSIUM SORBATE (TO MAINTAIN FRESHNESS), VITAMIN  D3, LIVE & ACTIVE YOGURT CULUTRES S. THERMOPHILUS, B.  BULGARICUS & L. ACIDOPHILUS.)"
     },
     {
-      "id": "98192",
-      "name": "Pineapple Overnight Oats",
-      "station": "Produce Market",
-      "period": "Breakfast",
-      "description": "Chia overnight oats with diced pineapple & coconut flakes",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 190,
-        "total_fat": 6.5,
-        "saturated_fat": 4,
-        "trans_fat": 0,
-        "cholesterol": 5,
-        "sodium": 70,
-        "carbohydrate": 28,
-        "fiber": 5,
-        "total_sugars": 15,
-        "protein": 5.6,
-        "calcium": 101.5,
-        "iron": 0.9,
-        "potassium": 240
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": true,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": true
-      },
-      "ingredients": "Pineapple, Reduced Fat Milk, Plain Non-Fat Greek Yogurt (Cultured Milk. 6 Live and Active Cultures: S. Thermophilus, L. Bulgaricus, L. Acidophilus, Bifidus, L. Casei, and L. Rhamnosus.), Oatmeal, Coconut Flakes (Coconut, Sugar, Warer, Propylene Glycol, Salt, Sodium Metabisulfite), Honey, Chia Seeds, Kosher Salt"
-    },
-    {
       "id": "98254",
       "name": "Raisins",
       "station": "Produce Market",
@@ -6200,6 +6086,44 @@
         "tree_nuts": false
       },
       "ingredients": "Lettuce"
+    },
+    {
+      "id": "105824",
+      "name": "Seasoned Shrimp",
+      "station": "Produce Market",
+      "period": "Lunch",
+      "description": "Cooked shrimp seasoned with salt and pepper",
+      "serving": "1 ozw",
+      "nutrition": {
+        "calories": 20,
+        "total_fat": 1,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 25,
+        "sodium": 214,
+        "carbohydrate": 0,
+        "fiber": 0,
+        "total_sugars": 0,
+        "protein": 3.2,
+        "calcium": 8.3,
+        "iron": 0,
+        "potassium": 0
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": true,
+        "tree_nuts": false
+      },
+      "ingredients": "Shrimp, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Black Pepper"
     },
     {
       "id": "98288",
@@ -7000,6 +6924,44 @@
       "ingredients": "Lettuce"
     },
     {
+      "id": "105825",
+      "name": "Seasoned Shrimp",
+      "station": "Produce Market",
+      "period": "Dinner",
+      "description": "Cooked shrimp seasoned with salt and pepper",
+      "serving": "1 ozw",
+      "nutrition": {
+        "calories": 20,
+        "total_fat": 1,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 25,
+        "sodium": 214,
+        "carbohydrate": 0,
+        "fiber": 0,
+        "total_sugars": 0,
+        "protein": 3.2,
+        "calcium": 8.3,
+        "iron": 0,
+        "potassium": 0
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": true,
+        "tree_nuts": false
+      },
+      "ingredients": "Shrimp, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Black Pepper"
+    },
+    {
       "id": "98304",
       "name": "Shredded Carrots",
       "station": "Produce Market",
@@ -7378,6 +7340,44 @@
         "tree_nuts": null
       },
       "ingredients": "Soup"
+    },
+    {
+      "id": "105826",
+      "name": "Mini Corn Muffin",
+      "station": "Soup",
+      "period": "Lunch",
+      "description": "Freshly baked sugar-topped corn muffin",
+      "serving": "1 muffin",
+      "nutrition": {
+        "calories": 90,
+        "total_fat": 2.5,
+        "saturated_fat": 0.5,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 187,
+        "carbohydrate": 17,
+        "fiber": 0,
+        "total_sugars": 7,
+        "protein": 0.9,
+        "calcium": 9.3,
+        "iron": 0.5,
+        "potassium": 0
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Muffin (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, DEGERMED YELLOW CORN MEAL, SOYBEAN OIL, MODIFIED CORN STARCH, YELLOW CORN FLOUR, LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE). CONTAINS 2% OR LESS OF: SALT, EGGS WITH SODIUM SILICOALUMINATE, MODIFIED WHEY, MONO AND DIGLYCERIDES, NONFAT MILK, XANTHAN GUM, SOY FLOUR.), Water, Granulated Sugar"
     },
     {
       "id": "98376",
@@ -8290,44 +8290,6 @@
         "tree_nuts": false
       },
       "ingredients": "Black Beans, Water, Medium salsa (Tomatoes (Tomatoes, Tomato Juice, Citric Acid [To Acidify], Calcium Chloride [Firming]), Tomato Puree (Tomato Paste, Water), Onions, Water, Green Chile Peppers, Jalapeño Peppers, Contains 2% or less of Iodized Salt (Contains Potassium Iodate), Distilled Vinegar, Garlic Powder, Xanthan Gum, Spice, Paprika, Calcium Chloride (Firming), Citric Acid (To Acidify)), Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Kosher Salt, Cumin, Black Pepper"
-    },
-    {
-      "id": "98430",
-      "name": "Slow-Braised Beef",
-      "station": "Tex Mex",
-      "period": "Dinner",
-      "description": "Slow-braised beef with chilies, lime and spices.",
-      "serving": "4 fl oz",
-      "nutrition": {
-        "calories": 100,
-        "total_fat": 4.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 30,
-        "sodium": 180,
-        "carbohydrate": 4,
-        "fiber": 1,
-        "total_sugars": 1,
-        "protein": 10.6,
-        "calcium": 20.7,
-        "iron": 1.6,
-        "potassium": 240
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Beef Chuck, Water, Onion, Chili Paste, Guajillo Paste, Lime Juice, Cider Vinegar, Vegetable Oil Blend, Garlic, Cumin, Coriander, Beef Base, Dried Oregano, Kosher Salt, Black Pepper"
     },
     {
       "id": "98331",
