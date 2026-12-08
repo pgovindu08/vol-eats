@@ -4,8 +4,8 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-12-07",
-  "scrapedAt": "2026-12-07T15:26:57.049Z",
-  "itemCount": 259,
+  "scrapedAt": "2026-12-08T05:03:58.738Z",
+  "itemCount": 263,
   "items": [
     {
       "id": "98824",
@@ -350,6 +350,44 @@
       "ingredients": "Bagel (POPPY BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, POPPY SEEDS, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE. ONION BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, MINCED ONIONS, CONTAINS LESS THAN 2% OF THE FOLLOWING: SALT, YEAST, WHEAT GLUTEN, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME.PLAIN BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR CONTAINS 2% OR LESS OF THE FOLLOWING: SALT, YEAST, VITAL WHEAT GLUTEN, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE, SESAME. CINNAMON RAISIN BAGEL- WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, RAISINS, BROWN SUGAR, CINNAMON FLAVOR BITS (SUGAR, WHEAT FLOUR, CINNAMON AND SOYBEAN OIL), YEAST, SALT, WHEAT GLUTEN, DOUGH CONDITIONER (ENRICHED WHEAT FLOUR [WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID] WHEAT GLUTEN AND 2% OR LESS OF EACH OF THE FOLLOWING; CANOLA OIL, ASCORBIC ACID, ENZYMES, SALT), CARAMEL COLOR, CINNAMON, SUGAR CANE MOLASSES, VINEGAR, SESAME. SESAME BAGEL- ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, BROWN SUGAR, SESAME SEEDS, CONTAINS 2% OF LESS OF EACH OF THE FOLLOWING: WHEAT GLUTEN, SALT, YEAST, MALTED WHEAT FLOUR, VINEGAR, CANOLA OIL, ASCORBIC ACID, ENZYMES, CALCIUM SULFATE.)"
     },
     {
+      "id": "105976",
+      "name": "Cherry Cobbler",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "A symphony of sweet, juicy cherries & tart notes, nestled under a crunchy oatmeal biscuit crust",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 200,
+        "total_fat": 3,
+        "saturated_fat": 1,
+        "trans_fat": 0,
+        "cholesterol": 15,
+        "sodium": 129,
+        "carbohydrate": 38,
+        "fiber": 2,
+        "total_sugars": 24,
+        "protein": 2.2,
+        "calcium": 59,
+        "iron": 1,
+        "potassium": 100
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Cherry Pie Filling, Reduced Fat Milk, Wheat Flour, Liquid Whole Eggs, Margarine, Oatmeal, Granulated Sugar, Baking Powder, Kosher Salt"
+    },
+    {
       "id": "98765",
       "name": "Chocolate Chip Cookie",
       "station": "Bakery",
@@ -692,6 +730,44 @@
       "ingredients": "Cream Cheese (PASTEURIZED MILK AND CREAM, SALT, CAROB BEAN GUM, CHEESE CULTURE), Water"
     },
     {
+      "id": "105980",
+      "name": "Boston Cream Parfait",
+      "station": "Bakery",
+      "period": "Dinner",
+      "description": "Layers of yellow cake , vanilla pudding, chocolate sauce, whipped topping and grated chocolate",
+      "serving": "each",
+      "nutrition": {
+        "calories": 190,
+        "total_fat": 4.5,
+        "saturated_fat": 3.5,
+        "trans_fat": 0,
+        "cholesterol": 5,
+        "sodium": 215,
+        "carbohydrate": 36,
+        "fiber": 1,
+        "total_sugars": 25,
+        "protein": 1.6,
+        "calcium": 11.7,
+        "iron": 6.8,
+        "potassium": 40
+      },
+      "vegan": false,
+      "vegetarian": null,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": null,
+        "milk": true,
+        "wheat": true,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Vanilla Pudding, Yellow Cake, Chocolate Syrup, Water, Whipped Topping, Chocolate Chips"
+    },
+    {
       "id": "104569",
       "name": "Carnival Cookie",
       "station": "Bakery",
@@ -728,6 +804,44 @@
         "tree_nuts": false
       },
       "ingredients": "Carnival Cookie (Enriched bleached flour (bleached wheat flour, malted barley flour, niacin, iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Margarine (palm oil, water, soybean oil, contains 2% or less of: salt, mono- and diglycerides, natural flavors [contains milk], citric acid, vitamin A palmitate added, beta carotene [color]), Semi-sweet chocolate chips (sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor, milk), Colored chocolate candies (semi-sweet chocolate [sugar, unsweetened chocolate, cocoa butter, dextrose, soy lecithin, natural flavor], sugar, coloring [titanium dioxide, red 40 lake, yellow 6 lake, yellow 6, yellow 5 lake, blue 1 lake, red 3, blue 2 lake], corn starch, confectioner's glaze [carnauba wax, beeswax, shellac]), Eggs, Dextrose, Contains 2% or less of: Water, Molasses, Baking soda, Salt, Pregelatinized wheat starch, Natural and artificial flavor.)"
+    },
+    {
+      "id": "105979",
+      "name": "Cherry Cobbler",
+      "station": "Bakery",
+      "period": "Dinner",
+      "description": "A symphony of sweet, juicy cherries & tart notes, nestled under a crunchy oatmeal biscuit crust",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 200,
+        "total_fat": 3,
+        "saturated_fat": 1,
+        "trans_fat": 0,
+        "cholesterol": 15,
+        "sodium": 129,
+        "carbohydrate": 38,
+        "fiber": 2,
+        "total_sugars": 24,
+        "protein": 2.2,
+        "calcium": 59,
+        "iron": 1,
+        "potassium": 100
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Cherry Pie Filling, Reduced Fat Milk, Wheat Flour, Liquid Whole Eggs, Margarine, Oatmeal, Granulated Sugar, Baking Powder, Kosher Salt"
     },
     {
       "id": "98815",
@@ -804,44 +918,6 @@
         "tree_nuts": false
       },
       "ingredients": "Brownie Mix (SUGAR, ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL, COCOA PROCESSEDWITH ALKALI, SOYBEAN OIL. CONTAINS 2% OR LESS OF: CORN STARCH, EGG WHITE, SALT, LEAVENING (BAKING SODA, MONOCALCIUM PHOSPHATE), NATURAL FLAVOR, SOY FLOUR, NONFAT MILK.), Icing (SUGAR, PALM OIL, WATER, CORN SYRUP, COCOA PROCESSED WITH ALKALI, CORN STARCH. CONTAINS 2% OR LESS OF: SALT, MONOGLYCERIDES, POTASSIUM SORBATE (PRESERVATIVE), POLYSORBATE 60, NATURAL AND ARTIFICIAL FLAVOR, SODIUM STEAROYL LACTYLATE, SODIUM ACID PYROPHOSPHATE, CITRIC ACID, COLOR ADDED, NONFAT MILK.), Water"
-    },
-    {
-      "id": "98813",
-      "name": "Spiced Peach Cobbler",
-      "station": "Bakery",
-      "period": "Dinner",
-      "description": "Cinnamon & nutmeg-spiced peaches nestled beneath a crunchy oatmeal biscuit crust",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 150,
-        "total_fat": 3,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 15,
-        "sodium": 104,
-        "carbohydrate": 28,
-        "fiber": 2,
-        "total_sugars": 14,
-        "protein": 2.7,
-        "calcium": 64.7,
-        "iron": 0.9,
-        "potassium": 180
-      },
-      "vegan": null,
-      "vegetarian": null,
-      "contains": {
-        "soy": null,
-        "eggs": null,
-        "fish": null,
-        "milk": null,
-        "wheat": null,
-        "gluten": null,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": null,
-        "tree_nuts": null
-      },
-      "ingredients": "Peaches in Pear Juice , Pear Juice , Reduced Fat Milk, Wheat Flour, Liquid Whole Eggs, Brown Sugar, Margarine, Cornstarch, Granulated Sugar, Oatmeal, Baking Powder, Cinnamon, Nutmeg, Kosher Salt"
     },
     {
       "id": "98812",
@@ -4492,26 +4568,64 @@
       "ingredients": "Lettuce, Creamy Caesar Dressing (SOYBEAN OIL, DISTILLED VINEGAR, WATER, APPLE CIDER VINEGAR, ROMANO CHEESE (PASTEURIZED PART-SKIM MILK, CHEESE CULTURES, SALT, ENZYMES), SALT, CONTAINS LESS THAN 2% OF GARLIC,* SUGAR, TABASCO ® BRAND PEPPER SAUCE (DISTILLED VINEGAR, RED PEPPER, SALT), SPICE, MUSTARD FLOUR, ANCHOVIES, MALTODEXTRIN, CARRAGEENAN, XANTHAN GUM, BETA CAROTENE (COLOR). *DRIED.), Croutons (ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SUNFLOWER OIL (WITH ROSEMARY EXTRACT AND ASCORBIC ACID [TO PRESERVE FRESHNESS]), WHEY, SALT, SUGAR, YEAST, 2% OR LESS OF SPICES, DEHYDRATED PARSLEY, ONION POWDER, PAPRIKA (COLOR), TURMERIC (COLOR), EXTRACTIVE OF PAPRIKA (COLOR), SPICE EXTRACTIVE, ENZYMES.), Parmesan Cheese (Parmesan Cheese (Pasteurized Part-Skim Milk, Cheese Culture, Salt, Enzymes). Anti-Caking Blend (Potato Starch, Powdered Cellulose).)"
     },
     {
-      "id": "105862",
-      "name": "Cavatappi Marinara with Spinach",
+      "id": "105983",
+      "name": "Cheese Sauce",
       "station": "Pasta",
       "period": "Dinner",
-      "description": "Sauteed spinach and mushrooms tossed with corkscrew pasta and marinara sauce",
-      "serving": "1 cup",
+      "description": "Rich and creamy hot cheese sauce",
+      "serving": "2 fl oz",
       "nutrition": {
-        "calories": 220,
-        "total_fat": 5.5,
-        "saturated_fat": 0.5,
+        "calories": 45,
+        "total_fat": 1.5,
+        "saturated_fat": 0,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 364,
-        "carbohydrate": 39,
-        "fiber": 5,
-        "total_sugars": 8,
-        "protein": 8,
-        "calcium": 86.8,
-        "iron": 3,
-        "potassium": 660
+        "sodium": 356,
+        "carbohydrate": 8,
+        "fiber": 0,
+        "total_sugars": 2,
+        "protein": 0.5,
+        "calcium": 17.8,
+        "iron": 0,
+        "potassium": 55
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": true,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Water, Cheese Sauce (MALTODEXTRIN, TAPIOCA STARCH, WHEY*, SALT, SOYBEAN OIL, MODIFIED CORNSTARCH, CANOLA OIL, 2% OR LESS OF BUTTERMILK*, SUGAR, YEAST EXTRACT, EXTRACTS OF ANNATTO & TURMERIC (COLOR), DRIED CHEDDAR CHEESE (CULTURED MILK, SALT, ENZYMES)*, NATURAL FLAVORS, SODIUM CASEINATE (A MILK DERIVATIVE), BUTTERMILK POWDER*, SPICES, CITRIC ACID, DISODIUM INOSINATE, DISODIUM GUANYLATE, PAPRIKA (COLOR).)"
+    },
+    {
+      "id": "105982",
+      "name": "Elbow Macaroni",
+      "station": "Pasta",
+      "period": "Dinner",
+      "description": "Fresh cooked al dente elbow macaroni",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 100,
+        "total_fat": 0.5,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 6,
+        "carbohydrate": 22,
+        "fiber": 2,
+        "total_sugars": 1,
+        "protein": 3.8,
+        "calcium": 12.4,
+        "iron": 0.9,
+        "potassium": 65
       },
       "vegan": true,
       "vegetarian": true,
@@ -4527,7 +4641,45 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Water, Marinara Sauce (Tomato Concentrate (water, tomato paste), Onion, Sugar, Garlic, Salt, Carrot Puree, Spices, Citric Acid, Natural Flavorings.), Pasta (SEMOLINA (WHEAT), DURUM WHEAT FLOUR, NIACIN (VITAMIN B3), FERROUS SULPHATE OR FERROUS LACTATE (IRON), THIAMINE MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID.), Spinach, Onion, Mushrooms, Garlic, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Parsley, Kosher Salt, Crushed Red Pepper"
+      "ingredients": "Water, Pasta (SEMOLINA (WHEAT), DURUM WHEAT FLOUR, NIACIN (VITAMIN B3), FERROUS SULPHATE OR FERROUS LACTATE (IRON), THIAMINE MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID.)"
+    },
+    {
+      "id": "105984",
+      "name": "Marinara Sauce",
+      "station": "Pasta",
+      "period": "Dinner",
+      "description": "Rich blend of tomatoes seasoned perfectly with basil, garlic and oregano",
+      "serving": "1 fl oz",
+      "nutrition": {
+        "calories": 10,
+        "total_fat": 0,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 48,
+        "carbohydrate": 2,
+        "fiber": 0,
+        "total_sugars": 2,
+        "protein": 0.5,
+        "calcium": 6.2,
+        "iron": 0.3,
+        "potassium": 100
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Marinara Sauce (Tomato Concentrate (water, tomato paste), Onion, Sugar, Garlic, Salt, Carrot Puree, Spices, Citric Acid, Natural Flavorings.), Granulated Sugar, Garlic Powder, Kosher Salt, Dried Basil, Black Pepper, Dried Oregano"
     },
     {
       "id": "98955",
@@ -6848,26 +7000,26 @@
       "ingredients": "Tomato "
     },
     {
-      "id": "105906",
-      "name": "Brunswick Pork Stew",
+      "id": "105977",
+      "name": "Chicken & Wild Rice Soup",
       "station": "Soup",
       "period": "Lunch",
-      "description": "Pork stew made with beans, corn,  Worcestershire and hot sauce",
+      "description": "Sautéed carrots, celery and onion simmered in chicken stock with grilled chicken breast, wild and long grain white rice, seasoned with parsley, thyme, basil & tarragon",
       "serving": "6 fl oz",
       "nutrition": {
-        "calories": 190,
-        "total_fat": 5.5,
-        "saturated_fat": 2,
+        "calories": 150,
+        "total_fat": 8,
+        "saturated_fat": 3.5,
         "trans_fat": 0,
-        "cholesterol": 60,
-        "sodium": 190,
-        "carbohydrate": 12,
-        "fiber": 2,
+        "cholesterol": 25,
+        "sodium": 718,
+        "carbohydrate": 15,
+        "fiber": 1,
         "total_sugars": 1,
-        "protein": 20.6,
-        "calcium": 22.4,
-        "iron": 1.7,
-        "potassium": 530
+        "protein": 3.8,
+        "calcium": 26.5,
+        "iron": 0.5,
+        "potassium": 240
       },
       "vegan": null,
       "vegetarian": null,
@@ -6883,45 +7035,7 @@
         "shellfish": null,
         "tree_nuts": null
       },
-      "ingredients": "Water, Seasoned Pork, Lima Beans, Corn Kernels, Red Skin Potatoes, Tomato Puree, Tomatoes, Lemon Juice, Hot Sauce, Garlic  Herb Seasoning, Kosher Salt"
-    },
-    {
-      "id": "105907",
-      "name": "Roasted Corn Chowder",
-      "station": "Soup",
-      "period": "Lunch",
-      "description": "Roasted corn, diced potatoes and onions in a creamy rich soup spiced with herbs and hot pepper sauce",
-      "serving": "6 fl oz",
-      "nutrition": {
-        "calories": 150,
-        "total_fat": 7,
-        "saturated_fat": 2.5,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 319,
-        "carbohydrate": 19,
-        "fiber": 2,
-        "total_sugars": 3,
-        "protein": 3.1,
-        "calcium": 35,
-        "iron": 0.6,
-        "potassium": 220
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": true,
-        "eggs": null,
-        "fish": false,
-        "milk": true,
-        "wheat": true,
-        "gluten": true,
-        "peanut": null,
-        "sesame": null,
-        "shellfish": false,
-        "tree_nuts": null
-      },
-      "ingredients": "Water, Corn Kernels, Whole Milk, Russet Potato, Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Wheat Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Celery, Onion, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Green Bell Pepper, Red Bell Pepper, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Tabasco Hot Sauce (DISTILLED VINEGAR, RED PEPPER, SALT.), Granulated Sugar, Black Pepper, Garlic Powder, Kosher Salt, Black Pepper, Dried Bay Leaf, Dried Thyme Leaf"
+      "ingredients": "Chicken with Wild Rice Soup"
     },
     {
       "id": "98792",
@@ -6998,6 +7112,44 @@
         "tree_nuts": false
       },
       "ingredients": "Green Onion"
+    },
+    {
+      "id": "105978",
+      "name": "Southwest Black Bean Soup",
+      "station": "Soup",
+      "period": "Lunch",
+      "description": "A hearty blend of black beans, tomatoes and jalapenos simmered in a cilantro and cumin infused broth",
+      "serving": "6 fl oz",
+      "nutrition": {
+        "calories": 90,
+        "total_fat": 0.5,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 191,
+        "carbohydrate": 18,
+        "fiber": 4,
+        "total_sugars": 2,
+        "protein": 4.2,
+        "calcium": 31.1,
+        "iron": 1.8,
+        "potassium": 300
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Black Bean Soup (WATER, BLACK BEANS, GROUND TOMATOES (TOMATOES,  TOMATO PUREE, CITRIC ACID), CORN, ONIONS, RICE FLOUR, CONTAINS LESS THAN 2%  OF GREEN CHILI PEPPERS, TOMATO PASTE, CHOPPED GARLIC, SUGAR, DEHYDRATED BLACK  BEANS (BLACK BEANS, SALT), LEMON JUICE CONCENTRATE, CILANTRO PASTE (CILANTRO,  CANOLA OIL, OLIVE OIL, CITRIC ACID), SALT, SPICES, SALT ENHANCER (POTASSIUM  CHLORIDE, CORN MALTODEXTRIN, YEAST EXTRACT, SALT, VINEGAR SOLIDS, NATURAL  FLAVORS), DRIED GARLIC, DRIED ONION)"
     },
     {
       "id": "105905",
@@ -7646,44 +7798,6 @@
       "ingredients": "Ranch Dressing (SOYBEAN OIL, WATER, CULTURED BUTTERMILK, EGG YOLK, DISTILLED VINEGAR, CONTAINS LESS THAN 2% OF SALT, MONOSODIUM GLUTAMATE, MODIFIED CORN STARCH, BUTTERMILK SOLIDS, SUGAR, GARLIC,* XANTHAN GUM, SPICE, CITRIC ACID, ONION,* SORBIC ACID (PRESERVATIVE), CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR), MILK, NATURAL FLAVOR, EGG WHITES. *DRIED), Avocado"
     },
     {
-      "id": "98974",
-      "name": "Chicken Tinga",
-      "station": "Tex Mex",
-      "period": "Dinner",
-      "description": "Pulled chicken thigh sautéed with tomatoes, onions, red peppers, chipotle, cumin and coriander",
-      "serving": "3 ozw",
-      "nutrition": {
-        "calories": 130,
-        "total_fat": 5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 65,
-        "sodium": 259,
-        "carbohydrate": 6,
-        "fiber": 1,
-        "total_sugars": 1,
-        "protein": 14.1,
-        "calcium": 27.7,
-        "iron": 1.1,
-        "potassium": 310
-      },
-      "vegan": false,
-      "vegetarian": false,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Chicken Thigh, Tomato Puree, Water, Onion, Garlic, Chipotle Soup Base  (RED BELL PEPPER PUREE (RED PEPPERS, WATER, SALT, CITRIC ACID), MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), ONIONS, CHIOPTLE POWDER, SALT, SUGAR, OLIVE OIL, JALAPENO PEPPERS, SPICES, CARROT, CELERY, ONION POWDER, VINEGAR, MODIFIED CORNSTARCH, 2% OR LESS OF PALM OIL, GARLIC, YEAST EXTRACT, NATURAL SMOKE FLAVOR, CITRIC ACID, NATURAL FLAVORS.), Red Wine Vinegar, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Coriander, Chicken Base (CHICKEN MEAT AND NATURAL CHICKEN JUICES, MALTODEXTRIN, AUTOLYZED YEAST EXTRACT, NATURAL FLAVORS, SALT, CORN STARCH, 2% OR LESS OF VEGETABLE OIL (CORN AND/OR CANOLA OIL), DISODIUM INOSINATE, DRIED CHICKEN BROTH, TURMERIC AND ANNATTO (COLOR), POTATO STARCH, DISODIUM GUANYLATE, CHICKEN FAT, PAPRIKA (COLOR), DRIED CHICKEN, SUGAR, SPICES, PAPAIN, CITRIC ACID.), Kosher Salt, Cumin, Dried Oregano, Black Pepper"
-    },
-    {
       "id": "98979",
       "name": "Cilantro-Lime Crema",
       "station": "Tex Mex",
@@ -7720,6 +7834,44 @@
         "tree_nuts": false
       },
       "ingredients": "Sour Cream (Cultured Cream, Enzyme.), Low-Fat Buttermilk, Lime Juice, Cilantro, Lemon Zest, Kosher Salt"
+    },
+    {
+      "id": "105985",
+      "name": "Citrus Braised Pork",
+      "station": "Tex Mex",
+      "period": "Dinner",
+      "description": "Pork marinated in lime, orange juice, garlic and bay leaf",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 180,
+        "total_fat": 11,
+        "saturated_fat": 4,
+        "trans_fat": 0,
+        "cholesterol": 55,
+        "sodium": 193,
+        "carbohydrate": 2,
+        "fiber": 0,
+        "total_sugars": 1,
+        "protein": 16,
+        "calcium": 19.3,
+        "iron": 1.1,
+        "potassium": 320
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Pork Shoulder, Orange Juice, Onion, Lime Juice, Garlic, Kosher Salt, Black Pepper"
     },
     {
       "id": "98977",
@@ -8710,26 +8862,26 @@
       "ingredients": "Russet Potato, Oat Milk (Oat base (water, oats), low erucic acid rapeseed oil. Contains 2% or less of: dipotassium phosphate, calcium carbonate, tricalcium phosphate, sea salt, dicalcium phosphate, riboflavin, vitamin A acetate, vitamin D2, vitamin B12), Plant Based Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Kosher Salt, Black Pepper"
     },
     {
-      "id": "98958",
-      "name": "Tomato Dijon Pot Roast",
+      "id": "105981",
+      "name": "Spice-Rubbed Pork Loin",
       "station": "True Balance",
       "period": "Dinner",
-      "description": "Tender beef braised in a flavorful tomato Dijon sauce",
-      "serving": "1 serving",
+      "description": "Oven-roasted pork loin rubbed with a sweet-spicy blend of peppers, paprika, chili powder and garlic",
+      "serving": "16 ozw",
       "nutrition": {
-        "calories": 210,
-        "total_fat": 6.5,
-        "saturated_fat": 2,
+        "calories": 1050,
+        "total_fat": 37,
+        "saturated_fat": 12.5,
         "trans_fat": 0,
-        "cholesterol": 65,
-        "sodium": 578,
-        "carbohydrate": 8,
+        "cholesterol": 395,
+        "sodium": 877,
+        "carbohydrate": 19,
         "fiber": 2,
-        "total_sugars": 3,
-        "protein": 25.8,
-        "calcium": 34.8,
-        "iron": 2.1,
-        "potassium": 580
+        "total_sugars": 16,
+        "protein": 146.6,
+        "calcium": 129,
+        "iron": 6.7,
+        "potassium": 2790
       },
       "vegan": false,
       "vegetarian": false,
@@ -8745,7 +8897,7 @@
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Beef Round Eye, Water, Onion, Carrots, Celery, Tomato Paste, Beef Base (ROASTED BEEF AND CONCENTRATED BEEF STOCK, MALTODEXTRIN, AUTOLYZED YEAST EXTRACT, HYDROLYZED CORN PROTEIN, CORN STARCH, CARROT PURÉE, NATURAL FLAVORS, DISODIUM INOSINATE AND DISODIUM GUANYLATE, 2% OR LESS OF SALT, CARAMEL COLOR, VEGETABLE OIL (CORN AND/OR CANOLA OIL), PAPRIKA (COLOR), POTATO STARCH, DEXTROSE, LACTIC ACID.), Red Wine Vinegar, Dijon Mustard (Distilled White Vinegar, Mustard Seed, Water, Salt, White Wine, Citric Acid, Tartaric Acid, Fruit Pectin, Sugar, Spices), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Water, Garlic, Kosher Salt, Cornstarch, Thyme, Black Pepper"
+      "ingredients": "Pork Loin, Granulated Sugar, Paprika, Chili Powder (CHILI PEPPER, SPICES, SALT, SILICON DIOXIDE (TO MAKE FREE FLOWING) AND GARLIC), Kosher Salt, Garlic Powder, Black Pepper, Cayenne Pepper"
     },
     {
       "id": "98959",
