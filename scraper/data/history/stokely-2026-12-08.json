@@ -4,9 +4,47 @@
   "serviceAreaId": 116094,
   "source": "https://dining.utk.edu/vendor/stokely-dining-hall/",
   "date": "2026-12-08",
-  "scrapedAt": "2026-12-08T18:31:54.705Z",
-  "itemCount": 238,
+  "scrapedAt": "2026-12-09T04:49:00.184Z",
+  "itemCount": 244,
   "items": [
+    {
+      "id": "106131",
+      "name": "Banana Cream Pie Cookie",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Banana Cream Pie Cookie",
+      "serving": "1 cookie",
+      "nutrition": {
+        "calories": 4270,
+        "total_fat": 113,
+        "saturated_fat": 8,
+        "trans_fat": 0.5,
+        "cholesterol": 40,
+        "sodium": 4198,
+        "carbohydrate": 769,
+        "fiber": 34,
+        "total_sugars": 219,
+        "protein": 69.8,
+        "calcium": 362.4,
+        "iron": 31.1,
+        "potassium": 1730
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Graham Cracker, Wheat Flour, White Chocolate Chips, Unsalted Butter, Liquid Whole Eggs, Brown Sugar, Granulated Sugar, Banana Pudding, Baking Soda, Pure Vanilla Extract, Salt"
+    },
     {
       "id": "66138",
       "name": "Bananas Foster Cupcake",
@@ -158,6 +196,44 @@
         "tree_nuts": null
       },
       "ingredients": "Brownie Mix, Water, Cream Cheese, Granulated Sugar, Liquid Whole Eggs, Margarine"
+    },
+    {
+      "id": "106130",
+      "name": "Lemon Poppy Mini Muffin",
+      "station": "Bakery",
+      "period": "Lunch",
+      "description": "Freshly baked miniature muffin with lemon and poppy seeds",
+      "serving": "1 muffin",
+      "nutrition": {
+        "calories": 110,
+        "total_fat": 3,
+        "saturated_fat": 1.5,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 159,
+        "carbohydrate": 19,
+        "fiber": 0,
+        "total_sugars": 10,
+        "protein": 1,
+        "calcium": 14.4,
+        "iron": 0.5,
+        "potassium": 35
+      },
+      "vegan": false,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": true,
+        "fish": false,
+        "milk": true,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Variety Muffin Mix (ENRICHED FLOUR BLEACHED (WHEAT FLOUR, NIACIN,  IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, PALM OIL, MODIFIED CORN STARCH, MODIFIED WHEY. CONTAINS  2% OR LESS OF: LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, MONO AND  DIGLYCERIDES, SALT, EGGS WITH SODIUM SILICOALUMINATE, XANTHAN GUM, NONFAT MILK, NATURAL FLAVOR, SOY FLOUR.), Water, Lemon Juice, Granulated Sugar, Poppy Seeds, Lemon Zest"
     },
     {
       "id": "66136",
@@ -3808,64 +3884,115 @@
       "ingredients": "Mushrooms"
     },
     {
-      "id": "106035",
-      "name": "Beef Meatballs",
+      "id": "106132",
+      "name": "Meat Sauce",
       "station": "Pasta",
       "period": "Dinner",
-      "description": "Beef meatballs",
-      "serving": "each",
+      "description": "Freshly made meat sauce",
+      "serving": "2 tablespoon",
       "nutrition": {
-        "calories": 70,
-        "total_fat": 5.5,
-        "saturated_fat": 2,
+        "calories": 35,
+        "total_fat": 2.5,
+        "saturated_fat": 1,
         "trans_fat": 0,
-        "cholesterol": 20,
-        "sodium": 168,
-        "carbohydrate": 2,
+        "cholesterol": 10,
+        "sodium": 9,
+        "carbohydrate": 1,
         "fiber": 0,
-        "total_sugars": 0,
-        "protein": 4.6,
-        "calcium": 13.2,
-        "iron": 0.5,
-        "potassium": 110
+        "total_sugars": 1,
+        "protein": 1.9,
+        "calcium": 7.2,
+        "iron": 0.3,
+        "potassium": 60
       },
       "vegan": false,
       "vegetarian": false,
       "contains": {
-        "soy": true,
-        "eggs": true,
+        "soy": false,
+        "eggs": false,
         "fish": false,
         "milk": false,
-        "wheat": true,
-        "gluten": true,
+        "wheat": false,
+        "gluten": false,
         "peanut": false,
         "sesame": false,
         "shellfish": false,
         "tree_nuts": false
       },
-      "ingredients": "Meatballs (HALAL BEEF, HALAL MECHANICALLY SEPARATED CHICKEN, WATER, EGGS, TEXTURED SOY FLOUR, CONTAINS 2% OR LESS OF THE FOLLOWING: OREGANO, DEHYDRATED ONIONS, SPICES, FLAVORINGS, BREAD CRUMBS (WHEAT FLOUR), CORN SYRUP SOLIDS, SOY FLOUR, SALT, SODIUM PHOSPHATE)"
+      "ingredients": "Tomatoes, Ground Beef, Onion, Tomato Paste, Red Bell Pepper, Green Bell Pepper, Garlic, Red Wine Vinegar, Dried Oregano, Black Pepper, Dried Basil"
     },
     {
-      "id": "66113",
-      "name": "Marinara Sauce",
+      "id": "106139",
+      "name": "Sauteed Chorizo",
       "station": "Pasta",
       "period": "Dinner",
-      "description": "Marinara Sauce",
-      "serving": "2 tablespoon",
+      "description": "Sauteed smoked pork sausage",
+      "serving": "1/4 cup",
       "nutrition": {
-        "calories": 10,
-        "total_fat": 0,
-        "saturated_fat": 0,
+        "calories": 150,
+        "total_fat": 12,
+        "saturated_fat": 4.5,
+        "trans_fat": 0,
+        "cholesterol": 30,
+        "sodium": 493,
+        "carbohydrate": 3,
+        "fiber": 1,
+        "total_sugars": 0,
+        "protein": 7.8,
+        "calcium": 16.1,
+        "iron": 1.3,
+        "potassium": 170
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Chorizo (Pork, Water, Spices, Paprika, Salt, Dried Vinegar, Sugar, Natural Flavorings, Dehydrated Garlic, Turmeric.)"
+    },
+    {
+      "id": "106137",
+      "name": "Southwest Chicken Alfredo",
+      "station": "Pasta",
+      "period": "Dinner",
+      "description": null,
+      "serving": null,
+      "nutrition": {},
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {},
+      "ingredients": null
+    },
+    {
+      "id": "106136",
+      "name": "Southwest Roasted Corn",
+      "station": "Pasta",
+      "period": "Dinner",
+      "description": "Oven-roasted corn tossed with taco seasoning",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 110,
+        "total_fat": 3,
+        "saturated_fat": 0.5,
         "trans_fat": 0,
         "cholesterol": 0,
-        "sodium": 37,
-        "carbohydrate": 2,
-        "fiber": 0,
-        "total_sugars": 2,
-        "protein": 0.5,
-        "calcium": 5.4,
-        "iron": 0.3,
-        "potassium": 100
+        "sodium": 53,
+        "carbohydrate": 21,
+        "fiber": 2,
+        "total_sugars": 3,
+        "protein": 3,
+        "calcium": 4.6,
+        "iron": 0.5,
+        "potassium": 210
       },
       "vegan": null,
       "vegetarian": null,
@@ -3881,7 +4008,7 @@
         "shellfish": null,
         "tree_nuts": null
       },
-      "ingredients": "Marinara Sauce"
+      "ingredients": "Corn Kernels, Vegetable Oil Blend, Taco Seasoning"
     },
     {
       "id": "106061",
@@ -4492,26 +4619,26 @@
       "ingredients": "Tomatoes, Tomato Puree, Water, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Onion, Garlic, Basil, Kosher Salt, Black Pepper, Dried Oregano"
     },
     {
-      "id": "65946",
-      "name": "Pepperoni Pizza",
+      "id": "106135",
+      "name": "Sausage Pizza",
       "station": "Pizza",
       "period": "Dinner",
-      "description": "House-made pizza dough topped with crispy pepperoni slices, rich tomato sauce and mozzarella cheese",
-      "serving": "1/8 cut",
+      "description": "House-made crust topped with tomato sauce, melted mozzarella cheese and talian Sausage",
+      "serving": "1 cut",
       "nutrition": {
-        "calories": 300,
-        "total_fat": 12.5,
-        "saturated_fat": 4.5,
+        "calories": 320,
+        "total_fat": 14.5,
+        "saturated_fat": 5,
         "trans_fat": 0.5,
         "cholesterol": 25,
-        "sodium": 647,
+        "sodium": 666,
         "carbohydrate": 36,
         "fiber": 3,
         "total_sugars": 3,
-        "protein": 13.7,
-        "calcium": 198.5,
+        "protein": 14.5,
+        "calcium": 204.3,
         "iron": 2.3,
-        "potassium": 220
+        "potassium": 240
       },
       "vegan": null,
       "vegetarian": null,
@@ -4527,7 +4654,7 @@
         "shellfish": null,
         "tree_nuts": null
       },
-      "ingredients": "All Purpose Flour, Mozzarella Cheese, Water, Pizza Sauce, Deli Pepperoni, Vegetable Oil Blend, Kosher Salt, Granulated Sugar, Yeast"
+      "ingredients": "All Purpose Flour, Mozzarella Cheese, Water, Pizza Sauce, Pork Sausage Topping, Vegetable Oil Blend, Kosher Salt, Granulated Sugar, Yeast"
     },
     {
       "id": "66194",
@@ -7646,6 +7773,44 @@
       "ingredients": "Dough (ENRICHED UNBLEACHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, IRON AS FERROUS SULFATE, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID), WATER, YEAST, HIGH FRUCTOSE CORN SYRUP, CONTAINS LESS THAN 2% OF THE FOLLOWING: SOYBEAN OIL, SALT, WHEAT GLUTEN, ASCORBIC ACID, ENZYME.), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic Powder"
     },
     {
+      "id": "106133",
+      "name": "Grilled Italian Sausage",
+      "station": "Traditions",
+      "period": "Lunch",
+      "description": "Grilled sliced Italian sausage",
+      "serving": "1/4 cup",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 14.5,
+        "saturated_fat": 5,
+        "trans_fat": 0,
+        "cholesterol": 40,
+        "sodium": 345,
+        "carbohydrate": 2,
+        "fiber": 0,
+        "total_sugars": 1,
+        "protein": 8,
+        "calcium": 9.6,
+        "iron": 0.6,
+        "potassium": 140
+      },
+      "vegan": null,
+      "vegetarian": null,
+      "contains": {
+        "soy": null,
+        "eggs": null,
+        "fish": null,
+        "milk": null,
+        "wheat": null,
+        "gluten": null,
+        "peanut": null,
+        "sesame": null,
+        "shellfish": null,
+        "tree_nuts": null
+      },
+      "ingredients": "Italian Sausage"
+    },
+    {
       "id": "106113",
       "name": "Italian Beef Meatball",
       "station": "Traditions",
@@ -7733,6 +7898,44 @@
         "tree_nuts": false
       },
       "ingredients": "Onion, Red Bell Pepper, Green Bell Pepper, Canola Oil, Kosher Salt"
+    },
+    {
+      "id": "106129",
+      "name": "Steamed Fresh Broccoli",
+      "station": "Traditions",
+      "period": "Lunch",
+      "description": "Steamed fresh broccoli florets",
+      "serving": "1/2 cup",
+      "nutrition": {
+        "calories": 20,
+        "total_fat": 0,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 18,
+        "carbohydrate": 4,
+        "fiber": 1,
+        "total_sugars": 1,
+        "protein": 1.5,
+        "calcium": 25.3,
+        "iron": 0.4,
+        "potassium": 170
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Broccoli"
     },
     {
       "id": "66179",
@@ -7849,44 +8052,6 @@
       "ingredients": "Dinner Roll"
     },
     {
-      "id": "66181",
-      "name": "Hearty Mashed Potatoes",
-      "station": "Traditions",
-      "period": "Dinner",
-      "description": "Hearty skin-on seasoned mashed potatoes",
-      "serving": "1/2 cup",
-      "nutrition": {
-        "calories": 100,
-        "total_fat": 3,
-        "saturated_fat": 1.5,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 79,
-        "carbohydrate": 16,
-        "fiber": 1,
-        "total_sugars": 1,
-        "protein": 2.2,
-        "calcium": 27.3,
-        "iron": 0.7,
-        "potassium": 370
-      },
-      "vegan": false,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": false,
-        "fish": false,
-        "milk": true,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Russet Potato, Whole Milk, Margarine (PALM OIL, WATER, SOYBEAN OIL, CONTAINS LESS THAN 2% OF SOY LECITHIN, VEGETABLE MONO & DIGLYCERIDES, POTASSIUM SORBATE (A PRESERVATIVE), CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY.), Kosher Salt, Black Pepper"
-    },
-    {
       "id": "106028",
       "name": "Herb Baked Chicken",
       "station": "Traditions",
@@ -7923,6 +8088,44 @@
         "tree_nuts": false
       },
       "ingredients": "Chicken, Montreal Steak Seasoning (COARSE SALT, SPICES (INCLUDING BLACK PEPPER AND RED PEPPER), GARLIC, ONION, SUNFLOWER OIL, NATURAL FLAVOR AND EXTRACTIVES OF PAPRIKA.), Dried Thyme Leaf"
+    },
+    {
+      "id": "106134",
+      "name": "Roasted Butternut Squash",
+      "station": "Traditions",
+      "period": "Dinner",
+      "description": "Oven-roasted diced butternut squash",
+      "serving": "1/4 cup",
+      "nutrition": {
+        "calories": 40,
+        "total_fat": 1,
+        "saturated_fat": 0,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 0,
+        "carbohydrate": 8,
+        "fiber": 1,
+        "total_sugars": 2,
+        "protein": 0.7,
+        "calcium": 33.2,
+        "iron": 0.5,
+        "potassium": 240
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Butternut Squash, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Black Pepper"
     },
     {
       "id": "66163",
@@ -8039,44 +8242,6 @@
       "ingredients": "Squash Zucchini, Water, Onion, Red Bell Pepper, Carrots, Mushrooms, Spinach, Curry Paste (CORIANDER, FENUGREEK, TURMERIC, CUMIN, BLACK PEPPER, BAY LEAVES, CELERYSEED, NUTMEG, CLOVES, ONION, RED PEPPER & GINGER), Tomato Paste, Serrano Pepper, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic, Ginger Root, Lime Juice, Kosher Salt, Cilantro, Black Pepper, Cumin"
     },
     {
-      "id": "66211",
-      "name": "Cajun Tofu",
-      "station": "Vegan",
-      "period": "Dinner",
-      "description": "Baked tofu coated with Cajun seasoning",
-      "serving": "1 slice",
-      "nutrition": {
-        "calories": 120,
-        "total_fat": 6,
-        "saturated_fat": 0.5,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 893,
-        "carbohydrate": 4,
-        "fiber": 1,
-        "total_sugars": 1,
-        "protein": 12,
-        "calcium": 204.4,
-        "iron": 2.6,
-        "potassium": 200
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": true,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride. ), Cajun Seasoning (Salt, Spices, Paprika, Garlic, Onion.)"
-    },
-    {
       "id": "66210",
       "name": "Red Beans & Rice",
       "station": "Vegan",
@@ -8113,6 +8278,44 @@
         "tree_nuts": false
       },
       "ingredients": "Water, White Rice, Dark Red Kidney Beans, Onion, Green Bell Pepper, Garlic, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Canola Oil, Kosher Salt, Black Pepper"
+    },
+    {
+      "id": "106138",
+      "name": "Spicy Plant-Based Chicken Tenders",
+      "station": "Vegan",
+      "period": "Dinner",
+      "description": "Baked plant-based chicken tenders glazed with a spicy sauce",
+      "serving": "3 each",
+      "nutrition": {
+        "calories": 400,
+        "total_fat": 14,
+        "saturated_fat": 2,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 2072,
+        "carbohydrate": 40,
+        "fiber": 7,
+        "total_sugars": 2,
+        "protein": 32.7,
+        "calcium": 173,
+        "iron": 3.9,
+        "potassium": 200
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": true,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": true,
+        "gluten": true,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Vegan Tenders  (Water, wheat flour, soy protein isolate, wheat gluten, vegetable oil (corn, canola and/or sunflower). Contains 2% or less of potato starch, yellow corn flour, maltodextrin, salt, yeast extract, spices, garlic powder, onion powder, tapioca starch, cornstarch, tricalcium phosphate, natural flavors, color added, leavening (sodium acid pyrophosphate, sodium bicarbonate), paprika extract color, xanthan gum.), Buffalo Wing Sauce (DISTILLED VINEGAR, AGED CAYENNE RED PEPPERS, SALT, WATER, CANOLA OIL, PAPRIKA, XANTHAN GUM (THICKENER), GARLIC POWDER & NATURAL FLAVOR.)"
     },
     {
       "id": "66016",

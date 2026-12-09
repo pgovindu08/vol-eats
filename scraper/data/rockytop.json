@@ -4,7 +4,7 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-12-08",
-  "scrapedAt": "2026-12-08T18:31:54.511Z",
+  "scrapedAt": "2026-12-09T04:48:59.975Z",
   "itemCount": 259,
   "items": [
     {
@@ -8482,44 +8482,6 @@
       "ingredients": "Water, White Rice"
     },
     {
-      "id": "85278",
-      "name": "Apple Cinnamon Muffin",
-      "station": "True Balance",
-      "period": "Dinner",
-      "description": "Freshly baked apple cinnamon muffin",
-      "serving": "1 muffin",
-      "nutrition": {
-        "calories": 410,
-        "total_fat": 13.5,
-        "saturated_fat": 8,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 412,
-        "carbohydrate": 44,
-        "fiber": 1,
-        "total_sugars": 36,
-        "protein": 2.3,
-        "calcium": 163.9,
-        "iron": 0.8,
-        "potassium": 120
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Rice Flour (Sweet White Rice Flour, Whole Grain Brown Rice Flour, Potato Starch, Whole Grain Sweet White Sorghum Flour, Tapioca Flour, Xanthan Gum.), Granulated Sugar, Apple Pie Filling (APPLE SLICES, WATER, HIGH FRUCTOSE CORN SYRUP,  FOOD STARCH MODIFIED (CORN), APPLE JUICE CONCENTRATE, NATURAL FRUIT FLAVOR,  POTASSIUM SORBATE (PRESERVATIVE), CITRIC ACID, SPICES AND ASCORBIC ACID TO  MAINTIN COLOR. ), Oat Milk (Oat base (water, oats), low erucic acid rapeseed oil. Contains 2% or less of: dipotassium phosphate, calcium carbonate, tricalcium phosphate, sea salt, dicalcium phosphate, riboflavin, vitamin A acetate, vitamin D2, vitamin B12), Plant Based Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Rice Flour (Sweet White Rice Flour, Whole Grain Brown Rice Flour, Potato Starch, Whole Grain Sweet White Sorghum Flour, Tapioca Flour, Xanthan Gum.), Plant Based Butter Spread (PALM KERNEL AND PALM OIL, WATER, SUNFLOWER OIL, PEA PROTEIN, SUNFLOWER LECITHIN, LACTIC ACID, NATURAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.), Egg Substitute (Potato Starch, Tapioca Flour, Baking Soda, Psyllium Husk Powder), Baking Powder, Brown Sugar, Granulated Sugar, Xanthan Gum, Kosher Salt, Pure Vanilla Extract, Cinnamon"
-    },
-    {
       "id": "106073",
       "name": "Chile Verde Chicken Drumstick",
       "station": "True Balance",
@@ -8556,6 +8518,44 @@
         "tree_nuts": false
       },
       "ingredients": "Chicken Drumstick, Tomatillo (Crushed Tomatillos), Green Chili Peppers, Granulated Sugar, Cilantro, Jalapeno Pepper, Brown Sugar, Garlic, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Lime Juice, Tabasco Hot Sauce (DISTILLED VINEGAR, RED PEPPER, SALT.), Cumin, Kosher Salt, Black Pepper, Kosher Salt, Black Pepper, Paprika, Chili Powder (CHILI PEPPER, SPICES, SALT, SILICON DIOXIDE (TO MAKE FREE FLOWING) AND GARLIC)"
+    },
+    {
+      "id": "106140",
+      "name": "Cranberry Oatmeal  Cookie",
+      "station": "True Balance",
+      "period": "Dinner",
+      "description": "Allergen friendly baked cranberry   oatmeal cookie",
+      "serving": "1 cookie",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 5,
+        "saturated_fat": 2,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 109,
+        "carbohydrate": 29,
+        "fiber": 2,
+        "total_sugars": 15,
+        "protein": 2,
+        "calcium": 10.9,
+        "iron": 1,
+        "potassium": 10
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Cookie Dough (Flour Blend (rolled oats, oat, tapioca), Cane Sugar, Palm Oil*, Dried Cranberries (cranberries, sugar, sunflower oil), Filtered Water, Molasses, Sea Salt, Baking Soda, Cinnamon.)"
     },
     {
       "id": "85101",
