@@ -1,0 +1,49 @@
+{
+  "hallId": "rockytop",
+  "hall": "Rocky Top Dining Hall",
+  "serviceAreaId": 125621,
+  "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
+  "date": "2026-12-13",
+  "scrapedAt": "2026-12-13T06:27:12.655Z",
+  "itemCount": 1,
+  "items": [
+    {
+      "id": "104972",
+      "name": "Broccoli  Cheddar Soup",
+      "station": "Soup",
+      "period": "Lunch",
+      "description": "Fresh cut broccoli and seasonings simmered in a velvety smooth cheese sauce",
+      "serving": "6 fl oz",
+      "nutrition": {
+        "calories": 190,
+        "total_fat": 13,
+        "saturated_fat": 7.5,
+        "trans_fat": 0,
+        "cholesterol": 35,
+        "sodium": 1083,
+        "carbohydrate": 11,
+        "fiber": 1,
+        "total_sugars": 4,
+        "protein": 7.4,
+        "calcium": 222.2,
+        "iron": 0.5,
+        "potassium": 180
+      },
+      "vegan": false,
+      "vegetarian": false,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": true,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Broccoli Cheddar Cheese Soup (Water, Broccoli, Pasteurized Processed Cheddar Cheese (Cheddar Cheese [Pasteurized Milk, Cheese Culture, Salt, Enzymes], Water, Sodium Phosphate, Milkfat, Salt, Apocarotenal [Color]), Pasteurized Process Cheese Spread (American Cheese [Cultured Milk, Salt, Enzymes], Water, Whey, Sodium Phosphate, Whey Protein Concentrate, Skim Milk, Salt, Milkfat, Artificial Color), Heavy Cream, Yellow Onions, Modified Food Starch, Broccoli Puree, Contains less than 2% of Salt, Cooked Chicken Meat, Sugar, Chicken Fat, Yeast Extract, Chicken Stock, Sodium Phosphate, Mono- and Diglycerides, Whey Powder, Hydrolyzed Corn Protein, Powdered Butter Blend (Whey Solids, Enzyme Modified Butter, Maltodextrin, Salt, Dehydrated Butter, Guar Gum, Annatto [Color], Turmeric [Color]), Onion Powder, Disodium Inosinate and Disodium Guanylate, Turmeric, Natural Flavor, Yellow 5, Red 40.)"
+    }
+  ]
+}
